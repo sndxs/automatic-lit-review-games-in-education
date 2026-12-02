@@ -1,0 +1,40 @@
+{
+ "authors": [
+  "Hanna David"
+ ],
+ "bibkey": "david2026video",
+ "cited_by": 0,
+ "country_context": "not reported",
+ "design": "narrative-review",
+ "doi": "10.5281/zenodo.22768009",
+ "education_level": "mixed",
+ "findings": [
+  {
+   "claim": "The review reports that moderate, purposeful gaming may improve visuospatial ability, attention, problem solving, mood regulation, social connection and selected educational outcomes.",
+   "page": 1,
+   "quote": "Research indicates that moderate, purposeful gaming may improve visuospatial abilities, attentional control, problem- solving, mood regulation, social connection, and selected educational outcomes."
+  },
+  {
+   "claim": "It also reports therapeutic potential of gaming-based interventions for depressive symptoms and attention difficulties in young people.",
+   "page": 1,
+   "quote": "Gaming-based interventions have also demonstrated therapeutic potential, particularly for depressive symptoms and attention-related difficulties among young people."
+  }
+ ],
+ "fulltext_chars": 47216,
+ "fulltext_url": "",
+ "game_category": "video-game-play-effects",
+ "key_finding": "Moderate, purposeful gaming may improve some cognitive, emotional, social and educational outcomes, but risks remain.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 14,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:34:16+00:00",
+ "sample": "not applicable (narrative review)",
+ "subject_domain": "cognitive, emotional and social development",
+ "theme": "video-game-effects",
+ "title": "Video and digital games: Historical controversies, benefits, and risks for children and adolescents",
+ "uid": "openalex:W7213265892",
+ "url": "https://doi.org/10.5281/zenodo.22768009",
+ "venue": "Journal of Child Development, Exceptionality and Education",
+ "year": 2026
+}

@@ -1,0 +1,40 @@
+{
+ "authors": [
+  "Yihan Liu"
+ ],
+ "bibkey": "liu2026digital",
+ "cited_by": 0,
+ "country_context": "China",
+ "design": "mixed-methods",
+ "doi": "",
+ "education_level": "primary",
+ "findings": [
+  {
+   "claim": "Aural skills improved descriptively, but the group-by-test interaction was not statistically significant.",
+   "page": 7,
+   "quote": "Aural skills improved descriptively, but the group × test interaction did not reach conventional statistical significance."
+  },
+  {
+   "claim": "The authors interpret the adapted application as most effective for outcomes supported by structured progression, repetition, feedback and motivational engagement in a short period.",
+   "page": 7,
+   "quote": "the findings suggest that the adapted application was particularly effective for outcomes that could be supported through structured progression, repeated task completion, feedback, and motivational engagement over a relatively short period."
+  }
+ ],
+ "fulltext_chars": 39832,
+ "fulltext_url": "",
+ "game_category": "digital-educational-game",
+ "key_finding": "An adapted music game-app helped outcomes supported by structured practice; the aural-skill group-by-test effect was not significant.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 14,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:34:16+00:00",
+ "sample": "not reported",
+ "subject_domain": "music knowledge and aural skills",
+ "theme": "learning-outcomes",
+ "title": "Digital Game-Based Learning in Chinese Primary Music Education: Impacts on Music Knowledge, Aural Skills, and Motivation",
+ "uid": "openalex:W7220170648",
+ "url": "https://openalex.org/W7220170648",
+ "venue": "SZTE Repository of Dissertations (University of Szeged)",
+ "year": 2026
+}

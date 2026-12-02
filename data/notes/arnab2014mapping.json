@@ -1,0 +1,48 @@
+{
+ "authors": [
+  "Sylvester Arnab",
+  "Theodore Lim",
+  "Maira B. Carvalho",
+  "Francesco Bellotti",
+  "Sara de Freitas",
+  "Sandy Louchart",
+  "Neil Suttie",
+  "Riccardo Berta",
+  "Alessandro De Gloria"
+ ],
+ "bibkey": "arnab2014mapping",
+ "cited_by": 1215,
+ "country_context": "not reported",
+ "design": "conceptual-or-theoretical",
+ "doi": "10.1111/bjet.12113",
+ "education_level": "not-specified",
+ "findings": [
+  {
+   "claim": "The paper proposes a model that supports analysis and design by reflecting on the pedagogical and game elements of a serious game.",
+   "page": 1,
+   "quote": "This paper proposes the Learning Mechanics-Game Mechanics (LM-GM) model, which supports SG analysis and design by allowing reflection on the various pedagogical and game elements in a SG."
+  },
+  {
+   "claim": "The authors found that serious-game design has been linked with entertainment game design, particularly in adopted game mechanics.",
+   "page": 15,
+   "quote": "In our work, we have found that SG design has been linked with entertainment game design, particularly in the context of adopted game mechanics."
+  }
+ ],
+ "fulltext_chars": 44494,
+ "fulltext_url": "",
+ "game_category": "serious-game-or-simulation",
+ "key_finding": "The LM-GM model maps pedagogical elements onto game mechanics to support the analysis and design of serious games.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 19,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:34:16+00:00",
+ "sample": "not reported",
+ "subject_domain": "serious game design and analysis",
+ "theme": "serious-games-simulations",
+ "title": "Mapping learning and game mechanics for serious games analysis",
+ "uid": "openalex:W1803184879",
+ "url": "https://doi.org/10.1111/bjet.12113",
+ "venue": "British Journal of Educational Technology",
+ "year": 2014
+}

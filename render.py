@@ -18,17 +18,31 @@ from latex_utils import escape_latex
 from storage import Store
 
 
-def _surname(name: str) -> str:
+_PARTICLES = {"de", "da", "do", "dos", "das", "del", "della", "di", "van", "von", "der", "den", "la", "le",
+              "bin", "ibn", "al", "el", "ter"}
+
+
+def _split_name(name: str):
+    """(surname, given names); handles 'Last, First' and 'First de Last'."""
     name = name.strip()
     if "," in name:
-        return name.split(",")[0].strip()
+        last, given = name.split(",", 1)
+        return last.strip(), given.strip()
     parts = name.split()
-    return parts[-1] if parts else name
+    if len(parts) <= 1:
+        return name, ""
+    i = len(parts) - 1
+    while i > 1 and parts[i - 1].lower() in _PARTICLES:
+        i -= 1
+    return " ".join(parts[i:]), " ".join(parts[:i])
+
+
+def _surname(name: str) -> str:
+    return _split_name(name)[0]
 
 
 def _initials(name: str) -> str:
-    name = name.strip()
-    given = name.split(",", 1)[1].strip() if "," in name else " ".join(name.split()[:-1])
+    given = _split_name(name)[1]
     return " ".join(f"{p[0].upper()}." for p in re.split(r"[\s\-]+", given) if p and p[0].isalpha())
 
 
@@ -110,7 +124,8 @@ def render_evidence_table(notes: List[dict]) -> str:
     header = ("\\textbf{Study} & \\textbf{Game type} & \\textbf{Level; domain} & "
               "\\textbf{Design; sample} & \\textbf{Key finding (verified)} \\\\")
     return ("{\\footnotesize\n\\setlength{\\tabcolsep}{3pt}\n"
-            "\\begin{longtable}{@{}p{2.3cm}p{2.0cm}p{2.5cm}p{2.9cm}p{6.1cm}@{}}\n"
+            "\\newcolumntype{R}[1]{>{\\raggedright\\arraybackslash}p{#1}}\n"
+            "\\begin{longtable}{@{}R{2.3cm}R{2.0cm}R{2.5cm}R{2.9cm}R{6.1cm}@{}}\n"
             f"\\toprule\n{header}\n\\midrule\n\\endfirsthead\n"
             f"\\toprule\n{header}\n\\midrule\n\\endhead\n\\bottomrule\n\\endfoot\n"
             + "\n".join(rows) + "\n\\end{longtable}\n}\n")

@@ -1,0 +1,43 @@
+{
+ "authors": [
+  "Idam Ragil Widianto Atmojo",
+  "Intan Nur Afifah",
+  "Matsuri",
+  "Fajar Danur Isnantyo"
+ ],
+ "bibkey": "atmojo2027enhancing",
+ "cited_by": 0,
+ "country_context": "Indonesia",
+ "design": "quasi-experimental",
+ "doi": "10.46328/ijtes.9303",
+ "education_level": "primary",
+ "findings": [
+  {
+   "claim": "Experimental group means rose from 66.88 to 84.17 versus 65.18 to 77.68 in the control group; the post-test difference was significant with a large effect.",
+   "page": 1,
+   "quote": "The experimental group's mean score increased from 66.88 to 84.17, while the control group increased from 65.18 to 77.68"
+  },
+  {
+   "claim": "The authors conclude that the board-game-assisted approach can improve science process skills in energy-transformation lessons.",
+   "page": 18,
+   "quote": "This study shows that board game-assisted Game-Based Learning (JoyR1D3) can improve elementary students' science process skills in learning about energy transformation."
+  }
+ ],
+ "fulltext_chars": 54751,
+ "fulltext_url": "",
+ "game_category": "tabletop-or-roleplay",
+ "key_finding": "A board-game-assisted lesson raised fourth-graders' science process skills more than the control lesson (d about 1.0).",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 22,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:34:16+00:00",
+ "sample": "N = 52 fourth-graders",
+ "subject_domain": "science process skills (energy)",
+ "theme": "learning-outcomes",
+ "title": "Enhancing Elementary Students' Science Process Skills through Game-Based Learning in Science Education",
+ "uid": "openalex:W7225035885",
+ "url": "https://doi.org/10.46328/ijtes.9303",
+ "venue": "International Journal of Technology in Education and Science",
+ "year": 2027
+}

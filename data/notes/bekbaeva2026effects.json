@@ -1,0 +1,44 @@
+{
+ "authors": [
+  "Mariyam Bekbaeva",
+  "Assyl Arenova",
+  "Gulzhanar Arynova",
+  "Zhupat Astambayeva",
+  "Rizayeva Luiza"
+ ],
+ "bibkey": "bekbaeva2026effects",
+ "cited_by": 0,
+ "country_context": "Kazakhstan",
+ "design": "quasi-experimental",
+ "doi": "10.11591/ijere.v15i6.40409",
+ "education_level": "primary",
+ "findings": [
+  {
+   "claim": "The experimental group significantly outperformed the control group, with a moderate intervention effect.",
+   "page": 1,
+   "quote": "The EG significantly outperformed the CG, indicating a moderate intervention effect."
+  },
+  {
+   "claim": "The advantage held after controlling for prior achievement.",
+   "page": 8,
+   "quote": "The findings indicate that students exposed to the PCaRD model achieved significantly higher FML outcomes compared to those receiving traditional instruction, even after controlling for prior achievement levels."
+  }
+ ],
+ "fulltext_chars": 45228,
+ "fulltext_url": "",
+ "game_category": "digital-educational-game",
+ "key_finding": "A structured digital-game lesson model (PCaRD) outperformed traditional teaching on mathematical literacy with a moderate effect.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 13,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:34:16+00:00",
+ "sample": "N = 139 fourth-graders",
+ "subject_domain": "functional mathematical literacy",
+ "theme": "learning-outcomes",
+ "title": "Effects of the PCaRD digital game-based learning model on functional mathematical literacy in primary mathematics education",
+ "uid": "openalex:W7239383655",
+ "url": "https://doi.org/10.11591/ijere.v15i6.40409",
+ "venue": "International Journal of Evaluation and Research in Education (IJERE)",
+ "year": 2026
+}

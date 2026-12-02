@@ -1,1 +1,42 @@
-{}
+{
+ "gamification": {
+  "n_papers": 3,
+  "text": "In a university course, gamified students scored higher on practical assignments and overall but performed poorly on written assignments, and student reports suggested that inadequate testing of the system can sharply reduce its motivational effects \\citep{dominguezdiaz2013gamifying}. A four-month randomised experiment with 40 programming undergraduates found that gamification (ranking, points and badges) affected learners differently depending on their personality traits \\citep{smiderle2020impact}. By contrast, 60 final-year students rated a gamified, scenario-based negotiation module highly (means 4.22 to 4.84), although as a survey it reports perceptions rather than measured learning \\citep{hassan2026evaluating}.",
+  "updated": "2026-12-02T18:34:43+00:00"
+ },
+ "learning-outcomes": {
+  "n_papers": 3,
+  "text": "A board-game-assisted science lesson produced larger gains in science process skills than the control lesson among 52 fourth-graders \\citep{atmojo2027enhancing}, and a digital-game lesson model outperformed traditional instruction on mathematical literacy among 139 fourth-graders, with a moderate effect that held after controlling for prior achievement \\citep{bekbaeva2026effects}. Effects were less clear for aural skills in a music game-app, where the improvement was not statistically significant and the authors read the app as most effective for outcomes that structured practice and feedback can support \\citep{liu2026digital}. Both quasi-experiments used modest samples (52 and 139 pupils), so the evidence points to promise rather than robust effects \\citep{atmojo2027enhancing,bekbaeva2026effects}.",
+  "updated": "2026-12-02T18:34:43+00:00"
+ },
+ "motivation-engagement": {
+  "n_papers": 2,
+  "text": "A quasi-experiment with 52 high school biology students found significant gains on all four ARCS motivation dimensions over eight weeks of ChatGPT-supported gamification, while students also reported limited personalised AI feedback, leaderboard-induced anxiety and higher cognitive load \\citep{xuting2027effect}. Interviews with university students about the game-based response system Kahoot! likewise reported the strongest influence on classroom dynamics, engagement and motivation \\citep{licorish2018students}. Both studies rest on students' own reports of their motivation or experience \\citep{xuting2027effect,licorish2018students}.",
+  "updated": "2026-12-02T18:34:43+00:00"
+ },
+ "reviews": {
+  "n_papers": 1,
+  "text": "A theoretical review argues that cognitive, motivational, affective and sociocultural perspectives must be integrated in game design and research, and that playfulness is orthogonal to learning theory \\citep{plass2015foundations}.",
+  "updated": "2026-12-02T18:34:43+00:00"
+ },
+ "serious-games-simulations": {
+  "n_papers": 1,
+  "text": "One conceptual contribution proposes the LM-GM model, which maps pedagogical elements onto game mechanics to support the analysis and design of serious games, and reports that serious-game design has been linked with entertainment game design, particularly in the mechanics adopted \\citep{arnab2014mapping}.",
+  "updated": "2026-12-02T18:34:43+00:00"
+ },
+ "tabletop-roleplay-escape": {
+  "n_papers": 1,
+  "text": "A pilot of Dungeons and Dragons as a medium for teaching philosophy to undergraduates drew overall positive initial responses, but the authors caution that its exploratory nature limits conclusions and note that the game lacked embedded feedback to correct students' misunderstandings of the philosophers' positions \\citep{fordham2026use}.",
+  "updated": "2026-12-02T18:34:43+00:00"
+ },
+ "teachers-classroom": {
+  "n_papers": 1,
+  "text": "A four-dimensional framework has been proposed to help tutors judge whether a game or simulation suits their learning context; it was applied to two practice examples to test its usefulness \\citep{freitas2005how}.",
+  "updated": "2026-12-02T18:34:43+00:00"
+ },
+ "video-game-effects": {
+  "n_papers": 1,
+  "text": "A narrative review concludes that moderate, purposeful gaming may improve visuospatial ability, attention, problem solving, mood regulation, social connection and selected educational outcomes, and that gaming-based interventions show therapeutic potential for depressive symptoms and attention difficulties in young people \\citep{david2026video}.",
+  "updated": "2026-12-02T18:34:43+00:00"
+ }
+}

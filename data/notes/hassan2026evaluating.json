@@ -1,0 +1,39 @@
+{
+ "authors": [
+  "Isyaku Hassan",
+  "Siti Zanariah Yusoff",
+  "Mohd Nazri Latiff Azmi",
+  "Nor Jijidiana Azmi",
+  "Qaribu Yahaya Nasidi"
+ ],
+ "bibkey": "hassan2026evaluating",
+ "cited_by": 0,
+ "country_context": "Malaysia",
+ "design": "survey-or-correlational",
+ "doi": "10.5281/zenodo.24461307",
+ "education_level": "higher-education",
+ "findings": [
+  {
+   "claim": "Perceptions were high on all dimensions, with learning effectiveness highest (M = 4.84) and usability and acceptability lowest (M = 4.22).",
+   "page": 1,
+   "quote": "The results showed high mean scores across all evaluated dimensions, with learning effectiveness rated highest (M = 4.84, SD = 0.453) and usability and acceptability rated lowest (M = 4.22, SD = 0.469)"
+  }
+ ],
+ "fulltext_chars": 41596,
+ "fulltext_url": "",
+ "game_category": "gamification",
+ "key_finding": "Students rated a gamified, scenario-based negotiation module highly (means 4.22 to 4.84), with learning effectiveness rated highest.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 17,
+ "quotes_verified": "1/1",
+ "read_at": "2026-12-02T18:34:16+00:00",
+ "sample": "N = 60 final-year students",
+ "subject_domain": "negotiation skills",
+ "theme": "gamification",
+ "title": "EVALUATING A GAMIFIED SCENARIO-BASED LEARNING MODULE TO ENHANCE ENGAGEMENT AND PRACTICAL NEGOTIATION SKILLS",
+ "uid": "openalex:W7238799268",
+ "url": "https://doi.org/10.5281/zenodo.24461307",
+ "venue": "International Journal of Education, Technology and Science",
+ "year": 2026
+}

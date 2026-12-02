@@ -1,0 +1,43 @@
+{
+ "authors": [
+  "Wen Xuting",
+  "Mohd Fadzil Abdul Hanid",
+  "Sharifah Maryam Syed Azman"
+ ],
+ "bibkey": "xuting2027effect",
+ "cited_by": 0,
+ "country_context": "not reported",
+ "design": "quasi-experimental",
+ "doi": "10.46328/ijtes.8155",
+ "education_level": "secondary",
+ "findings": [
+  {
+   "claim": "Motivation improved significantly on every ARCS dimension from pre- to post-intervention.",
+   "page": 1,
+   "quote": "Results showed significant improvements across all ARCS dimensions from pre- to post-intervention (p < .001)."
+  }
+ ],
+ "fulltext_chars": 50009,
+ "fulltext_url": "",
+ "game_category": "gamification",
+ "key_finding": "ChatGPT-supported gamification was followed by significant motivation gains on all four ARCS dimensions over eight weeks.",
+ "limitations": [
+  {
+   "claim": "Students reported limited personalised AI feedback, anxiety from leaderboard competition and higher cognitive load.",
+   "page": 1,
+   "quote": "Reported challenges included limited personalized AI feedback, competition-induced anxiety associated with leaderboard- based competition, and increased cognitive load resulting from complex AI-generated content."
+  }
+ ],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 27,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:34:16+00:00",
+ "sample": "N = 52 high school students",
+ "subject_domain": "biology",
+ "theme": "motivation-engagement",
+ "title": "The Effect of Generative AI and Gamification on Enhancing Students’ Motivation Based on the ARCS Model",
+ "uid": "openalex:W7225050682",
+ "url": "https://doi.org/10.46328/ijtes.8155",
+ "venue": "International Journal of Technology in Education and Science",
+ "year": 2027
+}

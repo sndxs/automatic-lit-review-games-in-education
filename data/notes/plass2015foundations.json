@@ -1,0 +1,42 @@
+{
+ "authors": [
+  "Jan L. Plass",
+  "Bruce D. Homer",
+  "Charles K. Kinzer"
+ ],
+ "bibkey": "plass2015foundations",
+ "cited_by": 3526,
+ "country_context": "not reported",
+ "design": "conceptual-or-theoretical",
+ "doi": "10.1080/00461520.2015.1122533",
+ "education_level": "not-specified",
+ "findings": [
+  {
+   "claim": "The authors argue that integrated cognitive, motivational, affective and sociocultural perspectives are necessary for game design and research.",
+   "page": 21,
+   "quote": "In this article we argued that the integrated viewpoints of cognitive, motivational, affective, and sociocultural perspectives are necessary for both game design and game research in order to fully capture what games have to offer for learning."
+  },
+  {
+   "claim": "They argue that playfulness is orthogonal to learning theory.",
+   "page": 1,
+   "quote": "arguing that playfulness is orthogonal to learning theory"
+  }
+ ],
+ "fulltext_chars": 121451,
+ "fulltext_url": "",
+ "game_category": "mixed-or-review",
+ "key_finding": "Cognitive, motivational, affective and sociocultural perspectives are all needed to design and research learning games.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 26,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:34:16+00:00",
+ "sample": "not applicable (theoretical review)",
+ "subject_domain": "theory of game-based learning",
+ "theme": "reviews",
+ "title": "Foundations of Game-Based Learning",
+ "uid": "openalex:W2290217614",
+ "url": "https://doi.org/10.1080/00461520.2015.1122533",
+ "venue": "Educational Psychologist",
+ "year": 2015
+}

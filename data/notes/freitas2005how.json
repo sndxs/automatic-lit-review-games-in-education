@@ -1,0 +1,41 @@
+{
+ "authors": [
+  "Sara de Freitas",
+  "Martin Oliver"
+ ],
+ "bibkey": "freitas2005how",
+ "cited_by": 1066,
+ "country_context": "not reported",
+ "design": "conceptual-or-theoretical",
+ "doi": "10.1016/j.compedu.2005.11.007",
+ "education_level": "mixed",
+ "findings": [
+  {
+   "claim": "The paper introduces a four-dimensional framework for tutors to evaluate games- and simulation-based learning in their practice.",
+   "page": 2,
+   "quote": "This paper aims to address this shortcoming by introducing a four-dimensional framework for helping tutors to evaluate the potential of using games- and simulation- based learning in their practice"
+  },
+  {
+   "claim": "The framework is applied to two practice examples to test its efficacy and structure critical reflection.",
+   "page": 2,
+   "quote": "The four-dimensional framework is applied to two examples from practice to test its efficacy and structure critical reflection upon practice."
+  }
+ ],
+ "fulltext_chars": 38343,
+ "fulltext_url": "",
+ "game_category": "serious-game-or-simulation",
+ "key_finding": "A four-dimensional framework helps tutors judge whether a game or simulation suits their learning context.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 20,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:34:16+00:00",
+ "sample": "not applicable (framework)",
+ "subject_domain": "evaluating games and simulations for teaching",
+ "theme": "teachers-classroom",
+ "title": "How can exploratory learning with games and simulations within the curriculum be most effectively evaluated?",
+ "uid": "openalex:W2032547829",
+ "url": "https://doi.org/10.1016/j.compedu.2005.11.007",
+ "venue": "Computers & Education",
+ "year": 2005
+}

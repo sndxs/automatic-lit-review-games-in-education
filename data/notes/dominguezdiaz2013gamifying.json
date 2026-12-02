@@ -1,0 +1,45 @@
+{
+ "authors": [
+  "Adrián Domínguez‐Díaz",
+  "Joseba Saenz-de-Navarrete",
+  "Luis de‐Marcos",
+  "Luis Fernández Sanz",
+  "Carmen Pagés",
+  "José-Javier Martínez-Herráiz"
+ ],
+ "bibkey": "dominguezdiaz2013gamifying",
+ "cited_by": 3173,
+ "country_context": "not reported",
+ "design": "mixed-methods",
+ "doi": "10.1016/j.compedu.2012.12.020",
+ "education_level": "higher-education",
+ "findings": [
+  {
+   "claim": "Gamified students did better on practical assignments and overall scores but performed poorly on written assignments.",
+   "page": 2,
+   "quote": "Students who completed the gamified experience get better scores in practical assignments and in overall score, but our findings also suggest that these students performed poorly on written assignments"
+  },
+  {
+   "claim": "Student reports suggest that poor testing of a gamification system can sharply reduce its motivational effects.",
+   "page": 26,
+   "quote": "a good testing process is essential when developing a gamification system; otherwise its motivational effects can be dramatically diminished by unaddressed usability and technical issues."
+  }
+ ],
+ "fulltext_chars": 58874,
+ "fulltext_url": "",
+ "game_category": "gamification",
+ "key_finding": "Gamified students scored better on practical work but worse on written assignments and participated less, despite higher initial motivation.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 28,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:34:16+00:00",
+ "sample": "not reported",
+ "subject_domain": "university e-learning course",
+ "theme": "gamification",
+ "title": "Gamifying learning experiences: Practical implications and outcomes",
+ "uid": "openalex:W2147489905",
+ "url": "https://doi.org/10.1016/j.compedu.2012.12.020",
+ "venue": "Computers & Education",
+ "year": 2013
+}

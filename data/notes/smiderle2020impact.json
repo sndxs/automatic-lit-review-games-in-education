@@ -1,0 +1,44 @@
+{
+ "authors": [
+  "Rodrigo Smiderle",
+  "Sandro José Rigo",
+  "Leonardo Brandão Marques",
+  "Jorge Arthur Peçanha de Miranda Coelho",
+  "Patrícia A. Jaques"
+ ],
+ "bibkey": "smiderle2020impact",
+ "cited_by": 948,
+ "country_context": "not reported",
+ "design": "experimental-or-RCT",
+ "doi": "10.1186/s40561-019-0098-x",
+ "education_level": "higher-education",
+ "findings": [
+  {
+   "claim": "Gamification affected users in distinct ways depending on their personality traits.",
+   "page": 1,
+   "quote": "We have found evidence that gamification affected users in distinct ways based on their personality traits."
+  },
+  {
+   "claim": "The effect of gamification depends on the specific characteristics of users.",
+   "page": 1,
+   "quote": "Our results indicate that the effect of gamification depends on the specific characteristics of users."
+  }
+ ],
+ "fulltext_chars": 30033,
+ "fulltext_url": "",
+ "game_category": "gamification",
+ "key_finding": "Gamification (ranking, points, badges) affected learners differently depending on their personality traits.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 11,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:34:16+00:00",
+ "sample": "N = 40 undergraduates",
+ "subject_domain": "programming",
+ "theme": "gamification",
+ "title": "The impact of gamification on students’ learning, engagement and behavior based on their personality traits",
+ "uid": "openalex:W2999191972",
+ "url": "https://doi.org/10.1186/s40561-019-0098-x",
+ "venue": "Smart Learning Environments",
+ "year": 2020
+}

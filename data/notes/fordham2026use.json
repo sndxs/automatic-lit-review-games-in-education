@@ -1,0 +1,44 @@
+{
+ "authors": [
+  "Olive Fordham",
+  "Richard C. Playford",
+  "David Maldwyn Ellis",
+  "Sean Walton",
+  "Liz Cable"
+ ],
+ "bibkey": "fordham2026use",
+ "cited_by": 0,
+ "country_context": "not reported",
+ "design": "other",
+ "doi": "10.5920/jpa.1755",
+ "education_level": "higher-education",
+ "findings": [
+  {
+   "claim": "Initial responses were overall positive, though the exploratory design prevents definitive conclusions.",
+   "page": 10,
+   "quote": "While the study's exploratory nature limits the ability to draw definitive conclusions, initial responses were overall positive."
+  },
+  {
+   "claim": "The game lacked embedded feedback to reinforce or redirect students' understanding of the philosophers' positions.",
+   "page": 11,
+   "quote": "the gameplay in D&D lacked embedded feedback mechanisms capable of reinforcing or redirecting how participants understood their assigned philosopher's principles, frameworks or beliefs."
+  }
+ ],
+ "fulltext_chars": 47333,
+ "fulltext_url": "",
+ "game_category": "tabletop-or-roleplay",
+ "key_finding": "A Dungeons and Dragons philosophy pilot drew positive initial responses but the game gave no built-in feedback to correct misunderstandings.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 19,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:34:16+00:00",
+ "sample": "not reported (pilot feasibility study)",
+ "subject_domain": "philosophy",
+ "theme": "tabletop-roleplay-escape",
+ "title": "The Use of Fantasy Roleplaying Games in Philosophy Education: A Reflective Feasibility Study",
+ "uid": "openalex:W7223133429",
+ "url": "https://doi.org/10.5920/jpa.1755",
+ "venue": "The Journal of Play in Adulthood",
+ "year": 2026
+}
