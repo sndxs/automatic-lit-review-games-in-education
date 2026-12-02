@@ -5,9 +5,9 @@
   "updated": "2026-12-02T19:00:38+00:00"
  },
  "equity-design": {
-  "n_papers": 1,
-  "text": "Youth game making is argued to provide a context for addressing participation, transparency and ethics, and to support learning of software design and other academic content \\citep{peppler2007what}.",
-  "updated": "2026-12-02T19:00:38+00:00"
+  "n_papers": 4,
+  "text": "A review of 21 studies on game-based learning for students with intellectual disabilities found mostly serious games on PCs aimed at cognitive rather than adaptive skills \\citep{stancin2020digital}, and eight weeks of digital game-based reading practice raised reading skills significantly faster than school support alone for 36 learners with special educational needs \\citep{salgarayeva2021effects}. Design-oriented work argues that youth game making can provide a context for addressing participation, transparency and ethics \\citep{peppler2007what}, while a review of design frameworks for generative-AI gamified learning finds that evaluation lags behind design, theory is decorative and ethics is hard to build into design conditions \\citep{zheng2026review}.",
+  "updated": "2026-12-02T19:06:18+00:00"
  },
  "game-based-assessment": {
   "n_papers": 4,
@@ -15,24 +15,24 @@
   "updated": "2026-12-02T19:00:38+00:00"
  },
  "gamification": {
-  "n_papers": 4,
-  "text": "A systematic review of 19 studies on tailored (personalised) gamification found that most tailor only to students' gamer types and that most experiments lack sufficient statistical evidence, especially on learning performance \\citep{oliveira2022tailored}. In a university course, gamified students scored higher on practical assignments and overall but performed poorly on written assignments, and student reports suggested that inadequate testing can sharply reduce a gamified system's motivational effects \\citep{dominguezdiaz2013gamifying}. A four-month randomised experiment with 40 programming undergraduates found that gamification affected learners differently depending on personality traits \\citep{smiderle2020impact}. By contrast, 60 final-year students rated a gamified, scenario-based negotiation module highly (means 4.22 to 4.84), although as a survey it reports perceptions rather than measured learning \\citep{hassan2026evaluating}.",
-  "updated": "2026-12-02T19:00:38+00:00"
+  "n_papers": 7,
+  "text": "A systematic review of 19 studies on tailored gamification found that most tailor only to students' gamer types and that most experiments lack sufficient statistical evidence, especially on learning performance \\citep{oliveira2022tailored}. A thematic review concludes that gamification can support achievement and motivation but that effects vary with instructional design, context and game elements, and highlights the limits of reward-centred approaches \\citep{villalun2026gamificationbased}. A narrative review of second-language learning concludes that gamification contributes positively to the learning experience while calling for empirical evidence \\citep{figueroa2015gamification}, and a scoping review of 155 studies on gamified cybersecurity education found research concentrated in higher education, with satisfaction, knowledge acquisition and engagement among the most frequently reported benefits \\citep{arifi2026gamification}. Single studies are mixed: in a university course, gamified students scored higher on practical assignments and overall but performed poorly on written assignments, and inadequate testing was said to reduce motivational effects \\citep{dominguezdiaz2013gamifying}; a four-month randomised experiment with 40 programming undergraduates found that gamification affected learners differently depending on personality traits \\citep{smiderle2020impact}; and 60 final-year students rated a gamified negotiation module highly (means 4.22 to 4.84), although as a survey it reports perceptions rather than measured learning \\citep{hassan2026evaluating}.",
+  "updated": "2026-12-02T19:06:18+00:00"
  },
  "learning-outcomes": {
-  "n_papers": 4,
-  "text": "A meta-analysis of 86 studies found a medium to large advantage of digital game-based STEM learning over conventional STEM learning (g = 0.62), while added game-design elements gave only a small to medium enhancement over base game versions (g = 0.30), with elements added for content learning more effective than those added for gaming experience \\citep{gui2023effectiveness}. Primary-school studies point the same way but are small: a board-game-assisted science lesson produced larger gains in science process skills than the control lesson among 52 fourth-graders \\citep{atmojo2027enhancing}, and a digital-game lesson model outperformed traditional instruction on mathematical literacy among 139 fourth-graders, with a moderate effect that held after controlling for prior achievement \\citep{bekbaeva2026effects}. Effects were less clear for aural skills in a music game-app, where the improvement was not statistically significant \\citep{liu2026digital}.",
-  "updated": "2026-12-02T19:00:38+00:00"
+  "n_papers": 6,
+  "text": "A meta-analysis of 86 studies found a medium to large advantage of digital game-based STEM learning over conventional STEM learning (g = 0.62), while added game-design elements gave only a small to medium enhancement over base game versions (g = 0.30), with elements added for content learning more effective than those added for gaming experience \\citep{gui2023effectiveness}. Evidence in mathematics is weaker: a meta-analysis of 24 studies found heterogeneous effects and only a small, marginally significant pooled advantage for mathematics video games (d = 0.13) \\citep{tokac2019effects}. A board-game-assisted science lesson produced larger gains in science process skills than the control lesson among 52 fourth-graders \\citep{atmojo2027enhancing}; a digital-game lesson model outperformed traditional instruction on mathematical literacy among 139 fourth-graders, with a moderate effect that held after controlling for prior achievement \\citep{bekbaeva2026effects}; and a two-year experiment with the Math-Island game environment reported increased mathematics achievement among 215 pupils, especially in calculation and word problems \\citep{yeh2019enhancing}. Effects were less clear for aural skills in a music game-app, where the improvement was not statistically significant \\citep{liu2026digital}.",
+  "updated": "2026-12-02T19:06:18+00:00"
  },
  "motivation-engagement": {
-  "n_papers": 2,
-  "text": "A quasi-experiment with 52 high school biology students found significant gains on all four ARCS motivation dimensions over eight weeks of ChatGPT-supported gamification, while students also reported limited personalised AI feedback, leaderboard-induced anxiety and higher cognitive load \\citep{xuting2027effect}. Interviews with university students about the game-based response system Kahoot! likewise reported the strongest influence on classroom dynamics, engagement and motivation \\citep{licorish2018students}. Both studies rest on students' own reports of their motivation or experience \\citep{xuting2027effect,licorish2018students}.",
-  "updated": "2026-12-02T18:34:43+00:00"
+  "n_papers": 7,
+  "text": "A systematic review concludes that digital games offer superior prospects for engagement and learning compared with textbooks, worksheets and lectures \\citep{ilic2024effects}. In 434 Thai university students, digital educational games were positively linked to learning motivation, with learning engagement as a mediator \\citep{li2024impact}. Game-based online quizzes raised engagement and motivation more than traditional online activities, and a leaderboard helped the academic performance of certain students \\citep{nadeem2023effect}; a Kahoot approach increased 65 undergraduates' interest in class and ambition for success and had a positive impact on motivation \\citep{bicen2018perceptions}; and interviewed students reported the strongest influence of Kahoot! on classroom dynamics, engagement and motivation \\citep{licorish2018students}. Among primary pupils, a game-based e-book environment improved mathematics achievement, self-efficacy and motivation but not mathematics anxiety \\citep{hung2014effects}. Costs are reported too: students in a ChatGPT-supported gamification quasi-experiment gained significantly on all four ARCS motivation dimensions yet reported limited personalised feedback, leaderboard-induced anxiety and higher cognitive load \\citep{xuting2027effect}.",
+  "updated": "2026-12-02T19:06:18+00:00"
  },
  "reviews": {
-  "n_papers": 1,
-  "text": "A theoretical review argues that cognitive, motivational, affective and sociocultural perspectives must be integrated in game design and research, and that playfulness is orthogonal to learning theory \\citep{plass2015foundations}.",
-  "updated": "2026-12-02T18:34:43+00:00"
+  "n_papers": 2,
+  "text": "A theoretical review argues that cognitive, motivational, affective and sociocultural perspectives must be integrated in game design and research, and that playfulness is orthogonal to learning theory \\citep{plass2015foundations}. A review of publications from 2001 to 2010 found that digital game-based learning research grew significantly and drew researchers from more countries \\citep{hwang2011advancements}.",
+  "updated": "2026-12-02T19:06:18+00:00"
  },
  "serious-games-simulations": {
   "n_papers": 6,
@@ -45,9 +45,9 @@
   "updated": "2026-12-02T19:00:38+00:00"
  },
  "teachers-classroom": {
-  "n_papers": 3,
-  "text": "A four-dimensional framework has been proposed to help tutors judge whether a game or simulation suits their learning context \\citep{freitas2005how}. Two training studies report attitude change: MinecraftEdu training significantly improved pre-service teachers' knowledge of, attitudes toward and application of game-based learning \\citep{gutierrez2016gamebased}, and a board-game training program shifted attitudes toward parental involvement positively, but only among practising teachers \\citep{kocsis2026bridging}.",
-  "updated": "2026-12-02T19:00:38+00:00"
+  "n_papers": 4,
+  "text": "A four-dimensional framework has been proposed to help tutors judge whether a game or simulation suits their learning context \\citep{freitas2005how}, and a commentary argued that games are powerful learning environments while questions remain about how they will be developed, deployed and accepted in higher education \\citep{oblinger2004next}. Two training studies report attitude change: MinecraftEdu training significantly improved pre-service teachers' knowledge of, attitudes toward and application of game-based learning \\citep{gutierrez2016gamebased}, and a board-game training program shifted attitudes toward parental involvement positively, but only among practising teachers \\citep{kocsis2026bridging}.",
+  "updated": "2026-12-02T19:06:18+00:00"
  },
  "video-game-effects": {
   "n_papers": 1,

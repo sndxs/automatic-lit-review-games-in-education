@@ -1,0 +1,42 @@
+{
+ "authors": [
+  "Muhammad Nadeem",
+  "Melinda Oroszlányová",
+  "Wael Farag"
+ ],
+ "bibkey": "nadeem2023effect",
+ "cited_by": 497,
+ "country_context": "not reported",
+ "design": "quasi-experimental",
+ "doi": "10.3390/computers12090177",
+ "education_level": "higher-education",
+ "findings": [
+  {
+   "claim": "Digital game-based learning had a more positive impact on engagement and motivation than traditional online activities.",
+   "page": 1,
+   "quote": "The results revealed that digital game-based learning has a more positive impact on student engagement and motivation compared to traditional online activities."
+  },
+  {
+   "claim": "A leaderboard positively affected the academic performance of certain students.",
+   "page": 1,
+   "quote": "The incorporation of a leaderboard as a gaming element in the study was found to positively impact the academic performance of certain"
+  }
+ ],
+ "fulltext_chars": 78876,
+ "fulltext_url": "",
+ "game_category": "digital-educational-game",
+ "key_finding": "Game-based online quizzes raised engagement and motivation more than traditional online activities; a leaderboard helped the performance of some students.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 23,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T19:05:46+00:00",
+ "sample": "n = 101 and n = 107 survey respondents (two phases)",
+ "subject_domain": "online quizzing in a seminar course",
+ "theme": "motivation-engagement",
+ "title": "Effect of Digital Game-Based Learning on Student Engagement and Motivation",
+ "uid": "openalex:W4386483604",
+ "url": "https://doi.org/10.3390/computers12090177",
+ "venue": "Computers",
+ "year": 2023
+}

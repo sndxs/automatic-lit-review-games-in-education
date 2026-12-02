@@ -1,0 +1,36 @@
+{
+ "authors": [
+  "Gwo‐Jen Hwang",
+  "Po‐Han Wu"
+ ],
+ "bibkey": "hwang2011advancements",
+ "cited_by": 413,
+ "country_context": "not reported",
+ "design": "narrative-review",
+ "doi": "10.1111/j.1467-8535.2011.01242.x",
+ "education_level": "not-specified",
+ "findings": [
+  {
+   "claim": "The number of articles increased significantly over the decade and researchers from more countries contributed.",
+   "page": 4,
+   "quote": "the number of articles has significantly increased during the past 10 years; moreover, researchers from more countries have contributed to this field in recent years."
+  }
+ ],
+ "fulltext_chars": 11879,
+ "fulltext_url": "",
+ "game_category": "mixed-or-review",
+ "key_finding": "A review of publications from 2001 to 2010 found digital game-based learning research grew sharply and spread to more countries.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 5,
+ "quotes_verified": "1/1",
+ "read_at": "2026-12-02T19:05:46+00:00",
+ "sample": "not applicable (publication review)",
+ "subject_domain": "trends in digital game-based learning research",
+ "theme": "reviews",
+ "title": "Advancements and trends in digital game‐based learning research: a review of publications in selected journals from 2001 to 2010",
+ "uid": "openalex:W2068071756",
+ "url": "https://doi.org/10.1111/j.1467-8535.2011.01242.x",
+ "venue": "British Journal of Educational Technology",
+ "year": 2011
+}

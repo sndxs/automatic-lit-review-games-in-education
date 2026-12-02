@@ -1,0 +1,43 @@
+{
+ "authors": [
+  "Salgarayeva, Gulnaz I.",
+  "Iliyasova, Gulaim G.",
+  "Makhanova, Aigul S.",
+  "Abdrayimov, Rakhymzhan T."
+ ],
+ "bibkey": "salgarayeva2021effects",
+ "cited_by": 0,
+ "country_context": "not reported",
+ "design": "quasi-experimental",
+ "doi": "",
+ "education_level": "primary",
+ "findings": [
+  {
+   "claim": "Reading skills of the game-based training group developed significantly faster than those of the control group.",
+   "page": 1,
+   "quote": "The results showed that the level of reading skills of learners in the training group, which used digital game, based learning to teach reading in Latin, developed significantly faster compared with the level of learners in the control group."
+  },
+  {
+   "claim": "Interest in learning increased in the training group.",
+   "page": 1,
+   "quote": "there was an increase in interest of learning learners in the training group"
+  }
+ ],
+ "fulltext_chars": 35700,
+ "fulltext_url": "",
+ "game_category": "digital-educational-game",
+ "key_finding": "Eight weeks of digital game-based reading practice raised reading skills significantly faster than school support alone for 36 learners with special educational needs.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 12,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T19:05:46+00:00",
+ "sample": "N = 36 learners with special educational needs",
+ "subject_domain": "reading the Latin alphabet (special educational needs)",
+ "theme": "equity-design",
+ "title": "The Effects of Using Digital Game Based Learning in Primary Classes with Inclusive Education",
+ "uid": "eric:EJ1312048",
+ "url": "https://eric.ed.gov/?id=EJ1312048",
+ "venue": "European Journal of Contemporary Education",
+ "year": 2021
+}

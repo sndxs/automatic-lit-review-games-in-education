@@ -1,0 +1,40 @@
+{
+ "authors": [
+  "Jorge Figueroa"
+ ],
+ "bibkey": "figueroa2015gamification",
+ "cited_by": 654,
+ "country_context": "not reported",
+ "design": "narrative-review",
+ "doi": "",
+ "education_level": "not-specified",
+ "findings": [
+  {
+   "claim": "The author concludes that gamification in L2 learning contributes positively to the learning experience.",
+   "page": 19,
+   "quote": "it can be established that the use of Gamification in L2 learning contributes positively to the learning experience based on the information presented."
+  },
+  {
+   "claim": "The paper calls for empirical evidence and research on the strategy.",
+   "page": 1,
+   "quote": "It also calls for a necessity of empirical evidence and research in regards to the strategy."
+  }
+ ],
+ "fulltext_chars": 54327,
+ "fulltext_url": "",
+ "game_category": "gamification",
+ "key_finding": "A narrative review concludes gamification contributes positively to second-language learning experience but calls for empirical evidence.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 23,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T19:05:46+00:00",
+ "sample": "not applicable (narrative review)",
+ "subject_domain": "second language learning",
+ "theme": "gamification",
+ "title": "Using Gamification to Enhance Second Language Learning.",
+ "uid": "openalex:W2123867854",
+ "url": "https://openalex.org/W2123867854",
+ "venue": "Digital Education Review",
+ "year": 2015
+}

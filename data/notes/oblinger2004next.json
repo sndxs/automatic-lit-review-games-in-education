@@ -1,0 +1,40 @@
+{
+ "authors": [
+  "Diana G. Oblinger"
+ ],
+ "bibkey": "oblinger2004next",
+ "cited_by": 873,
+ "country_context": "not reported",
+ "design": "conceptual-or-theoretical",
+ "doi": "10.5334/2004-8-oblinger",
+ "education_level": "higher-education",
+ "findings": [
+  {
+   "claim": "The author argues games offer potentially powerful learning environments.",
+   "page": 1,
+   "quote": "Games are no longer just for fun; they offer potentially powerful learning environments."
+  },
+  {
+   "claim": "Questions remain about how games will be developed, deployed and accepted in higher education.",
+   "page": 1,
+   "quote": "a number of questions remain about how games will be developed, deployed and accepted in higher education"
+  }
+ ],
+ "fulltext_chars": 33169,
+ "fulltext_url": "",
+ "game_category": "other",
+ "key_finding": "A commentary argues games are powerful learning environments but questions remain about how they will be developed, deployed and accepted in higher education.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 18,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T19:05:46+00:00",
+ "sample": "not applicable (commentary)",
+ "subject_domain": "games as learning environments",
+ "theme": "teachers-classroom",
+ "title": "The Next Generation of Educational Engagement",
+ "uid": "openalex:W2107726150",
+ "url": "https://doi.org/10.5334/2004-8-oblinger",
+ "venue": "Journal of Interactive Media in Education",
+ "year": 2004
+}

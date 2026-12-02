@@ -1,0 +1,42 @@
+{
+ "authors": [
+  "Chun‐Ming Hung",
+  "Iwen Huang",
+  "Gwo‐Jen Hwang"
+ ],
+ "bibkey": "hung2014effects",
+ "cited_by": 418,
+ "country_context": "Taiwan",
+ "design": "quasi-experimental",
+ "doi": "10.1007/s40692-014-0008-8",
+ "education_level": "primary",
+ "findings": [
+  {
+   "claim": "The game-based e-book model effectively promoted achievement, self-efficacy and motivation in mathematics.",
+   "page": 1,
+   "quote": "The experimental results show that the game- based e-book learning model effectively promoted the students' learning achievement, self-efficacy, and motivation of mathematics."
+  },
+  {
+   "claim": "Mathematics anxiety ratings did not differ significantly across the three groups.",
+   "page": 1,
+   "quote": "However, no significant differences were found between the mathematical anxiety ratings of the three groups."
+  }
+ ],
+ "fulltext_chars": 34393,
+ "fulltext_url": "",
+ "game_category": "digital-educational-game",
+ "key_finding": "A game-based e-book environment improved pupils' mathematics achievement, self-efficacy and motivation, but not mathematics anxiety.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 16,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T19:05:46+00:00",
+ "sample": "N = 69 pupils in three classes",
+ "subject_domain": "mathematics (anxiety, self-efficacy, motivation)",
+ "theme": "motivation-engagement",
+ "title": "Effects of digital game-based learning on students’ self-efficacy, motivation, anxiety, and achievements in learning mathematics",
+ "uid": "openalex:W2053885544",
+ "url": "https://doi.org/10.1007/s40692-014-0008-8",
+ "venue": "Journal of Computers in Education",
+ "year": 2014
+}

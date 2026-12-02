@@ -1,0 +1,42 @@
+{
+ "authors": [
+  "Jelena Ilic",
+  "Mirjana Ivanovic",
+  "Aleksandra Klašnja-Milicevic"
+ ],
+ "bibkey": "ilic2024effects",
+ "cited_by": 0,
+ "country_context": "not reported",
+ "design": "systematic-review-or-meta-analysis",
+ "doi": "",
+ "education_level": "mixed",
+ "findings": [
+  {
+   "claim": "The review concludes that digital games offer superior prospects for engagement and learning compared with textbooks, worksheets and lectures.",
+   "page": 14,
+   "quote": "Digital games offer superior prospects for engagement and learning in comparison to conventional teaching tools, such as textbooks, worksheets, and verbal lectures."
+  },
+  {
+   "claim": "Prior experience in STEM subjects has a positive effect on student motivation.",
+   "page": 14,
+   "quote": "prior experience in STEM subjects has a positive effect on student motivation"
+  }
+ ],
+ "fulltext_chars": 55773,
+ "fulltext_url": "",
+ "game_category": "digital-educational-game",
+ "key_finding": "A systematic review of game-based STEM learning and motivation concludes digital games offer better prospects for engagement than conventional tools.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 17,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T19:05:46+00:00",
+ "sample": "not reported (systematic review)",
+ "subject_domain": "STEM motivation",
+ "theme": "motivation-engagement",
+ "title": "Effects of Digital Game-Based Learning in STEM Education on Students&apos; Motivation: A Systematic Literature Review",
+ "uid": "eric:EJ1422633",
+ "url": "https://eric.ed.gov/?id=EJ1422633",
+ "venue": "Journal of Baltic Science Education",
+ "year": 2024
+}

@@ -1,0 +1,47 @@
+{
+ "authors": [
+  "Umit Tokac",
+  "Elena Novak",
+  "Christopher Glen Thompson"
+ ],
+ "bibkey": "tokac2019effects",
+ "cited_by": 607,
+ "country_context": "not reported",
+ "design": "systematic-review-or-meta-analysis",
+ "doi": "10.1111/jcal.12347",
+ "education_level": "mixed",
+ "findings": [
+  {
+   "claim": "Effect sizes across the 24 studies were heterogeneous in magnitude and direction.",
+   "page": 2,
+   "quote": "Results from the 24 collected studies showed heterogeneity among effect sizes, both in magnitude and direction."
+  },
+  {
+   "claim": "The pooled effect was small and only marginally significant (d = 0.13, p = .02), favouring mathematics video games.",
+   "page": 2,
+   "quote": "(dRE = 0.13, p = .02) suggested that mathematics video games contributed to higher learning gains as compared to traditional instructional methods"
+  },
+  {
+   "claim": "The authors conclude video games are a slightly effective strategy for teaching mathematics across PreK-12.",
+   "page": 2,
+   "quote": "Overall findings indicate that video games are a slightly effective instructional strategy for teaching mathematics across PreK-12th grade levels."
+  }
+ ],
+ "fulltext_chars": 53293,
+ "fulltext_url": "",
+ "game_category": "digital-educational-game",
+ "key_finding": "A meta-analysis of 24 studies found only a small, marginally significant advantage of mathematics video games (d = 0.13) over traditional instruction, with heterogeneous effects.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 50,
+ "quotes_verified": "3/3",
+ "read_at": "2026-12-02T19:05:46+00:00",
+ "sample": "k = 24 studies",
+ "subject_domain": "mathematics (PreK-12)",
+ "theme": "learning-outcomes",
+ "title": "Effects of game‐based learning on students' mathematics achievement: A meta‐analysis",
+ "uid": "openalex:W2913074290",
+ "url": "https://doi.org/10.1111/jcal.12347",
+ "venue": "Journal of Computer Assisted Learning",
+ "year": 2019
+}

@@ -1,0 +1,52 @@
+{
+ "authors": [
+  "Bardh Arifi",
+  "Jørn Calvert Dolve",
+  "Natalia López Romero",
+  "Ayub Abdirazak Ali",
+  "Kasper Keiserud Mikalsen",
+  "Ali Abdulkadir Hirsi",
+  "Ricardo Colomo‐Palacios",
+  "Γεώργιος Λαμπρόπουλος"
+ ],
+ "bibkey": "arifi2026gamification",
+ "cited_by": 0,
+ "country_context": "not reported",
+ "design": "systematic-review-or-meta-analysis",
+ "doi": "10.3390/info17121210",
+ "education_level": "higher-education",
+ "findings": [
+  {
+   "claim": "The scoping review analysed 155 studies on gamification in cybersecurity education.",
+   "page": 1,
+   "quote": "this scoping review analyzed 155 studies"
+  },
+  {
+   "claim": "Empirical research was concentrated in higher education (56.6%).",
+   "page": 1,
+   "quote": "Empirical research was concentrated in higher education (56.6%)"
+  },
+  {
+   "claim": "The most frequently reported benefits were satisfaction and enjoyment, knowledge acquisition, engagement and motivation.",
+   "page": 1,
+   "quote": "Satisfaction and enjoyment (65.7%), knowledge acquisition (63.6%), engagement (58.6%), and motivation (39.4%) were the most frequently reported benefits"
+  }
+ ],
+ "fulltext_chars": 138452,
+ "fulltext_url": "",
+ "game_category": "gamification",
+ "key_finding": "A scoping review of 155 studies on gamified cybersecurity education found research concentrated in higher education and benefits reported mostly as satisfaction, knowledge and engagement.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 48,
+ "quotes_verified": "3/3",
+ "read_at": "2026-12-02T19:05:46+00:00",
+ "sample": "k = 155 studies",
+ "subject_domain": "cybersecurity education",
+ "theme": "gamification",
+ "title": "Gamification in Cybersecurity Education: A Scoping Review",
+ "uid": "openalex:W7241940849",
+ "url": "https://doi.org/10.3390/info17121210",
+ "venue": "Information",
+ "year": 2026
+}

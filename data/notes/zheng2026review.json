@@ -1,0 +1,35 @@
+{
+ "authors": [
+  "Xiaohui Zheng"
+ ],
+ "bibkey": "zheng2026review",
+ "cited_by": 0,
+ "country_context": "not reported",
+ "design": "narrative-review",
+ "doi": "10.62051/jedss.v1n7.07",
+ "education_level": "not-specified",
+ "findings": [
+  {
+   "claim": "Current framework research has three shortcomings: evaluation lags behind design, theory is decorative, and ethics is hard to build into design conditions.",
+   "page": 1,
+   "quote": "There are three obvious shortcomings in the current framework research: evaluation lags behind design, theory remains limited to decoration, and ethics is difficult to enter into design conditions."
+  }
+ ],
+ "fulltext_chars": 31396,
+ "fulltext_url": "",
+ "game_category": "gamification",
+ "key_finding": "A review of design frameworks for generative-AI gamified learning finds evaluation lags design, theory is decorative and ethics is hard to build into design.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 9,
+ "quotes_verified": "1/1",
+ "read_at": "2026-12-02T19:05:46+00:00",
+ "sample": "not applicable (conceptual review)",
+ "subject_domain": "generative-AI gamified learning design frameworks",
+ "theme": "equity-design",
+ "title": "A Review of Design-Based Research Frameworks for Generative AI-empowered Game-based Learning",
+ "uid": "openalex:W7241577104",
+ "url": "https://doi.org/10.62051/jedss.v1n7.07",
+ "venue": "Journal of Educational Development and Social Sciences",
+ "year": 2026
+}

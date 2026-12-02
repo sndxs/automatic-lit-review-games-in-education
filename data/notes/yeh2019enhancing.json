@@ -1,0 +1,39 @@
+{
+ "authors": [
+  "Charles Y.C. Yeh",
+  "Hercy N.H. Cheng",
+  "Zhi Hong Chen",
+  "Calvin C.Y. Liao",
+  "Tak-Wai Chan"
+ ],
+ "bibkey": "yeh2019enhancing",
+ "cited_by": 377,
+ "country_context": "Taiwan",
+ "design": "quasi-experimental",
+ "doi": "10.1186/s41039-019-0100-9",
+ "education_level": "primary",
+ "findings": [
+  {
+   "claim": "Mathematics achievement increased, especially in calculation and word problems.",
+   "page": 1,
+   "quote": "As a result of this experiment, we found that there is an increase in students' mathematics achievement, especially in the calculation and word problems."
+  }
+ ],
+ "fulltext_chars": 53569,
+ "fulltext_url": "",
+ "game_category": "digital-educational-game",
+ "key_finding": "Over two years, 215 elementary pupils using the Math-Island game environment improved in mathematics achievement, especially calculation and word problems.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 19,
+ "quotes_verified": "1/1",
+ "read_at": "2026-12-02T19:05:46+00:00",
+ "sample": "N = 215 elementary students",
+ "subject_domain": "mathematics",
+ "theme": "learning-outcomes",
+ "title": "Enhancing achievement and interest in mathematics learning through Math-Island",
+ "uid": "openalex:W2934733553",
+ "url": "https://doi.org/10.1186/s41039-019-0100-9",
+ "venue": "Research and Practice in Technology Enhanced Learning",
+ "year": 2019
+}

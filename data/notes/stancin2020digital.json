@@ -1,0 +1,42 @@
+{
+ "authors": [
+  "Stancin, Kristian",
+  "Hoic-Božic, Nataša",
+  "Skocic-Mihic, Sanja"
+ ],
+ "bibkey": "stancin2020digital",
+ "cited_by": 0,
+ "country_context": "not reported",
+ "design": "systematic-review-or-meta-analysis",
+ "doi": "",
+ "education_level": "not-specified",
+ "findings": [
+  {
+   "claim": "The most common game type was the serious game and the most common technology was a PC with additional equipment, with tablets also often used.",
+   "page": 1,
+   "quote": "The results showed that the most common type of game was serious game, and the most common used technology was PC with additional equipment, but tablets were also often used."
+  },
+  {
+   "claim": "Studies focused more on developing cognitive abilities than adaptive skills.",
+   "page": 1,
+   "quote": "the studies were more focused on the development of cognitive abilities rather than of adaptive skills"
+  }
+ ],
+ "fulltext_chars": 46007,
+ "fulltext_url": "",
+ "game_category": "digital-educational-game",
+ "key_finding": "A review of 21 studies on game-based learning for students with intellectual disabilities found mostly serious games on PCs, aimed at cognitive rather than adaptive skills.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 19,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T19:05:46+00:00",
+ "sample": "k = 21 studies",
+ "subject_domain": "students with intellectual disabilities",
+ "theme": "equity-design",
+ "title": "Using Digital Game-Based Learning for Students with Intellectual Disabilities -- A Systematic Literature Review",
+ "uid": "eric:EJ1257493",
+ "url": "https://eric.ed.gov/?id=EJ1257493",
+ "venue": "Informatics in Education",
+ "year": 2020
+}

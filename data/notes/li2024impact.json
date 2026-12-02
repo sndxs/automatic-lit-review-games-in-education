@@ -1,0 +1,42 @@
+{
+ "authors": [
+  "Youling Li",
+  "Di Chen",
+  "Xinxia Deng"
+ ],
+ "bibkey": "li2024impact",
+ "cited_by": 472,
+ "country_context": "Thailand",
+ "design": "survey-or-correlational",
+ "doi": "10.1371/journal.pone.0294350",
+ "education_level": "higher-education",
+ "findings": [
+  {
+   "claim": "Digital educational games positively influenced motivation for learning, with learning engagement as a mediator.",
+   "page": 1,
+   "quote": "digital educational games positively influence student's motivation for learning; Second, learning engagement serves as a mediator between digital educational games and student's motivation for learning"
+  },
+  {
+   "claim": "The digital environment moderated the relationship between digital educational games and learning engagement.",
+   "page": 1,
+   "quote": "the digital environment moderates the relationship between digital educational games and student's learning engagement"
+  }
+ ],
+ "fulltext_chars": 64132,
+ "fulltext_url": "",
+ "game_category": "digital-educational-game",
+ "key_finding": "In 434 Thai university students, digital educational games were positively linked to learning motivation, mediated by engagement.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 21,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T19:05:46+00:00",
+ "sample": "N = 434 university students",
+ "subject_domain": "student motivation for learning",
+ "theme": "motivation-engagement",
+ "title": "The impact of digital educational games on student’s motivation for learning: The mediating effect of learning engagement and the moderating effect of the digital environment",
+ "uid": "openalex:W4390738747",
+ "url": "https://doi.org/10.1371/journal.pone.0294350",
+ "venue": "PLoS ONE",
+ "year": 2024
+}

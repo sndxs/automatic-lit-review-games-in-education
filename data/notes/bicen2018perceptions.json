@@ -1,0 +1,41 @@
+{
+ "authors": [
+  "Hüseyin Bicen",
+  "Senay Kocakoyun"
+ ],
+ "bibkey": "bicen2018perceptions",
+ "cited_by": 730,
+ "country_context": "not reported",
+ "design": "mixed-methods",
+ "doi": "10.3991/ijet.v13i02.7467",
+ "education_level": "higher-education",
+ "findings": [
+  {
+   "claim": "Gamification increased students' interest in class and their ambition for success.",
+   "page": 1,
+   "quote": "The findings showed that inclusion of a gamification method increased the interest of students in the class, and increased student ambitions for success."
+  },
+  {
+   "claim": "The method also had a positive impact on student motivation.",
+   "page": 1,
+   "quote": "This method was also found to have a positive impact on student motivation."
+  }
+ ],
+ "fulltext_chars": 50380,
+ "fulltext_url": "",
+ "game_category": "gamification",
+ "key_finding": "A Kahoot gamification approach increased 65 undergraduates' interest in class and ambition for success and had a positive impact on motivation.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 22,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T19:05:46+00:00",
+ "sample": "N = 65 undergraduates",
+ "subject_domain": "preschool teacher education (Kahoot)",
+ "theme": "motivation-engagement",
+ "title": "Perceptions of Students for Gamification Approach: Kahoot as a Case Study",
+ "uid": "openalex:W2789073291",
+ "url": "https://doi.org/10.3991/ijet.v13i02.7467",
+ "venue": "International Journal of Emerging Technologies in Learning (iJET)",
+ "year": 2018
+}

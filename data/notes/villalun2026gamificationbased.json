@@ -1,0 +1,40 @@
+{
+ "authors": [
+  "Jezamine E. Villalun"
+ ],
+ "bibkey": "villalun2026gamificationbased",
+ "cited_by": 0,
+ "country_context": "not reported",
+ "design": "narrative-review",
+ "doi": "10.38124/ijisrt/26nov1146",
+ "education_level": "secondary",
+ "findings": [
+  {
+   "claim": "Gamification can support achievement and motivation, but effects vary with instructional design, context and game elements.",
+   "page": 1,
+   "quote": "The literature generally indicates that gamification can support academic achievement and student motivation; however, its effects vary according to instructional design, learning context, and the game elements employed."
+  },
+  {
+   "claim": "The review highlights limits of reward-centred approaches and the need to align gamified activities with curricular objectives.",
+   "page": 1,
+   "quote": "The review also highlights the limitations of reward-centered approaches and the need to align gamified activities with curricular objectives."
+  }
+ ],
+ "fulltext_chars": 22902,
+ "fulltext_url": "",
+ "game_category": "gamification",
+ "key_finding": "A thematic review finds gamification can support achievement and motivation but effects vary with design, context and elements, and reward-centred designs have limits.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 5,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T19:05:46+00:00",
+ "sample": "not applicable (thematic review)",
+ "subject_domain": "gamification and academic performance",
+ "theme": "gamification",
+ "title": "Gamification-Based Instruction and Academic Performance in Secondary Education: A Thematic Review of Learning Outcomes, Motivation and Instructional Design",
+ "uid": "openalex:W7241954770",
+ "url": "https://doi.org/10.38124/ijisrt/26nov1146",
+ "venue": "International Journal of Innovative Science and Research Technology (IJISRT)",
+ "year": 2026
+}
