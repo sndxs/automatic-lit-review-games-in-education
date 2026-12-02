@@ -17,8 +17,10 @@ elif [ "$code" -ne 0 ]; then
   exit "$code"
 fi
 
-git config user.name "github-actions[bot]"
-git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+if [ -n "${GITHUB_ACTIONS:-}" ]; then   # on GitHub only; locally your own git identity is used
+  git config user.name "github-actions[bot]"
+  git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+fi
 
 git switch -C "$BRANCH" >&2 || exit 1
 git add literature_review_official.tex literature_review_official.pdf >&2 || git add literature_review_official.tex >&2
