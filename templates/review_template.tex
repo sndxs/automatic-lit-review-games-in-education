@@ -1,0 +1,73 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\setlength{\parskip}{0.5em}
+\setlength{\parindent}{0pt}
+\setlength{\bibsep}{3pt}
+
+\title{@@TITLE@@}
+\author{Automated review, maintained through a human-approval workflow}
+\date{@@DATE_LINE@@}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\fbox{\parbox{0.92\textwidth}{\small @@STATUS_BOX@@}}
+\end{center}
+
+\begin{abstract}
+@@ABSTRACT@@
+\end{abstract}
+
+\section{Scope and evidence rule}
+This review covers games used in education: game-based learning, gamification, serious games and
+simulations, commercial games repurposed for teaching, tabletop, role-playing and escape-room games,
+game-based assessment, and the educational effects of video games.
+
+\textbf{Evidence rule.} A study enters this review only if its open-access full text was downloaded
+and read in full. Each finding listed for a study is backed by a verbatim passage that was
+machine-checked against the study's own text. Studies that were found but whose full text could not be
+obtained are \emph{not} cited or summarised here, because they were not read.
+
+@@METHOD_COUNTS@@
+
+\section{Evidence table}
+@@EVIDENCE_TABLE@@
+
+\section{Thematic synthesis}
+Each paragraph is written only from the verified findings of the studies cited in it. Studies that do
+not fit a theme appear in the evidence table only.
+
+@@THEME_SECTIONS@@
+
+\section{Limitations of this review}
+\begin{itemize}
+\item \textbf{Open-access bias.} Only studies with a retrievable open full text can be included, so
+paywalled research is under-represented.
+\item \textbf{English only.} Non-English studies are not searched or read.
+\item \textbf{Model-assisted reading.} Findings are extracted by a language model and constrained by
+verbatim-quote checking, but the choice of what counts as a main finding, the theme assignment and the
+synthesis wording are model judgements. Treat this as a map of the literature, not a substitute for
+reading the primary studies.
+\item \textbf{No quality appraisal.} Study quality is described (design and sample) but not formally
+scored. Counts of studies are not evidence of effect sizes.
+\item \textbf{Backlog.} The corpus grows daily; a candidate queue is read in priority order (most
+cited and most recent first), so recent coverage can be incomplete.
+\end{itemize}
+
+\bibliographystyle{plainnat}
+\begin{thebibliography}{999}
+@@BIBLIOGRAPHY@@
+\end{thebibliography}
+
+\end{document}

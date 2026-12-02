@@ -1,0 +1,23 @@
+# downloaded papers are never committed (copyright); only extracted, verified notes are
+papers/
+logs/
+out/
+backups/
+__pycache__/
+*.pyc
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# LaTeX build artifacts (the .tex and .pdf outputs ARE committed)
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+*.toc
+*.synctex.gz

@@ -1,0 +1,89 @@
+name: Daily literature review
+
+on:
+  schedule:
+    - cron: "17 11 * * *"      # every day, 11:17 UTC
+  workflow_dispatch:
+    inputs:
+      max_reads:
+        description: "Max papers to read this run (blank = default of 20). Raise it to drain the backlog faster."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: daily-review
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+      S2_API_KEY: ${{ secrets.S2_API_KEY }}
+      CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+      GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      NOTIFY_EMAIL_TO: ${{ secrets.NOTIFY_EMAIL_TO }}
+      GH_TOKEN: ${{ github.token }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      MAX_READS_PER_RUN: ${{ github.event.inputs.max_reads || '20' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install LaTeX
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq latexmk texlive-latex-recommended texlive-latex-extra \
+            texlive-fonts-recommended lmodern
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run the pipeline (discover, read full texts, synthesise, render interim paper)
+        run: python main.py
+
+      - name: Commit results to main
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data literature_review_interim.tex literature_review_interim.pdf
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit -m "$(python scripts/commit_msg.py)"
+            git pull --rebase origin main
+            git push origin main
+          fi
+
+      - name: Open or refresh the approval pull request
+        id: pr
+        if: ${{ !cancelled() }}
+        run: |
+          url="$(bash scripts/prepare_pr.sh)"
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+          echo "Approval PR: ${url:-none}"
+
+      - name: Email the daily summary
+        if: ${{ !cancelled() }}
+        env:
+          PR_URL: ${{ steps.pr.outputs.url }}
+        run: python notifier.py
+
+      - name: Email a failure alert
+        if: ${{ failure() }}
+        run: python notifier.py --failure

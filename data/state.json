@@ -1,0 +1,17 @@
+{
+ "backfill_pages": {
+  "arxiv:game-based-learning": 1,
+  "arxiv:gamification": 1,
+  "arxiv:serious-games": 1,
+  "eric:game-based-learning": 1,
+  "eric:gamification": 1,
+  "eric:serious-games": 1,
+  "eric:video-games-effects": 1,
+  "openalex:game-based-learning": 1,
+  "openalex:gamification": 1,
+  "openalex:serious-games": 1,
+  "openalex:video-games-effects": 1
+ },
+ "last_content_update": "",
+ "last_run": "2026-12-02T17:42:01+00:00"
+}
