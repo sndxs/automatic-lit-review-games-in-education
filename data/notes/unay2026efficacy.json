@@ -1,0 +1,41 @@
+{
+ "authors": [
+  "Gülin Unay",
+  "Sedat Beceren"
+ ],
+ "bibkey": "unay2026efficacy",
+ "cited_by": 1,
+ "country_context": "not reported",
+ "design": "mixed-methods",
+ "doi": "10.5281/zenodo.23677395",
+ "education_level": "primary",
+ "findings": [
+  {
+   "claim": "Success did not differ significantly between the game and traditional-assessment groups, although the game group scored slightly higher.",
+   "page": 17,
+   "quote": "The results indicated no significant difference in success between the two groups, despite the experimental group's scores being slightly higher."
+  },
+  {
+   "claim": "The researcher regards games as effective assessment tools because of their positive impact on motivation, despite the null unit-test result.",
+   "page": 19,
+   "quote": "while unit tests did not reveal a significant difference, the researcher regards games as effective assessment tools due to their positive impact on motivation."
+  }
+ ],
+ "fulltext_chars": 40361,
+ "fulltext_url": "",
+ "game_category": "game-based-assessment",
+ "key_finding": "Digital-game formative assessment produced no significant score difference versus traditional assessment, though motivation benefits were reported.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 22,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "N = 62 fifth-graders, 4 teachers",
+ "subject_domain": "English as a foreign language (formative assessment)",
+ "theme": "game-based-assessment",
+ "title": "The Efficacy of a Digital Gamified Assessment Tool in Teaching English to Young Learners",
+ "uid": "openalex:W7223678986",
+ "url": "https://doi.org/10.5281/zenodo.23677395",
+ "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+ "year": 2026
+}

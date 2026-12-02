@@ -1,0 +1,41 @@
+{
+ "authors": [
+  "David Checa",
+  "Andrés Bustillo"
+ ],
+ "bibkey": "checa2019review",
+ "cited_by": 907,
+ "country_context": "not reported",
+ "design": "systematic-review-or-meta-analysis",
+ "doi": "10.1007/s11042-019-08348-9",
+ "education_level": "mixed",
+ "findings": [
+  {
+   "claim": "Cheaper, better VR hardware and software have boosted publications on VR serious games since 2015.",
+   "page": 18,
+   "quote": "The launch of new high-quality affordable hardware and software media for VR has, since 2015, boosted the number of publications on these topics."
+  },
+  {
+   "claim": "Evaluation remains a critical issue for reaching sound conclusions about learning rates.",
+   "page": 18,
+   "quote": "Evaluation therefore remains a critical issue to assure reasonable conclusions related to learning rates."
+  }
+ ],
+ "fulltext_chars": 72284,
+ "fulltext_url": "",
+ "game_category": "serious-game-or-simulation",
+ "key_finding": "A review of 135 immersive-VR serious games finds publications rising since 2015 and evaluation of learning still a critical weakness.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 27,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "k = 135 proposals",
+ "subject_domain": "immersive VR serious games for learning and training",
+ "theme": "serious-games-simulations",
+ "title": "A review of immersive virtual reality serious games to enhance learning and training",
+ "uid": "openalex:W2993958428",
+ "url": "https://doi.org/10.1007/s11042-019-08348-9",
+ "venue": "Multimedia Tools and Applications",
+ "year": 2019
+}

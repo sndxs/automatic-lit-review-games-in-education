@@ -1,0 +1,37 @@
+{
+ "authors": [
+  "Theofylaktos Anastasiadis",
+  "Γεώργιος Λαμπρόπουλος",
+  "Kerstin Viola Siakas"
+ ],
+ "bibkey": "anastasiadis2018digital",
+ "cited_by": 505,
+ "country_context": "not reported",
+ "design": "narrative-review",
+ "doi": "10.31695/ijasre.2018.33016",
+ "education_level": "mixed",
+ "findings": [
+  {
+   "claim": "The authors state that serious games offer motivating and engaging experiences, interactive environments and collaborative learning.",
+   "page": 1,
+   "quote": "Serious games offer motivating and engaging experiences, interactive learning environments and collaborative learning activities."
+  }
+ ],
+ "fulltext_chars": 25478,
+ "fulltext_url": "",
+ "game_category": "serious-game-or-simulation",
+ "key_finding": "An overview states that serious games offer motivating, engaging, interactive and collaborative learning experiences.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 6,
+ "quotes_verified": "1/1",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "not applicable (overview)",
+ "subject_domain": "serious games in education (overview)",
+ "theme": "serious-games-simulations",
+ "title": "Digital Game-based Learning and Serious Games in Education",
+ "uid": "openalex:W2905499353",
+ "url": "https://doi.org/10.31695/ijasre.2018.33016",
+ "venue": "International Journal of Advances in Scientific Research and Engineering",
+ "year": 2018
+}

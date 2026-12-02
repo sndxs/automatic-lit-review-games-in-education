@@ -1,0 +1,37 @@
+{
+ "authors": [
+  "Zsófia Kocsis",
+  "Hajnalka Fényes",
+  "Gabriella Pusztai"
+ ],
+ "bibkey": "kocsis2026bridging",
+ "cited_by": 1,
+ "country_context": "not reported",
+ "design": "quasi-experimental",
+ "doi": "10.17083/w2g7zx98",
+ "education_level": "adult-or-professional",
+ "findings": [
+  {
+   "claim": "Attitudes toward parental involvement shifted positively after the board-game training, but only among practising teachers when the groups were examined separately.",
+   "page": 1,
+   "quote": "Pre- and post-intervention results indicate a positive shift in attitudes regarding PI based on the three composite scores, but only among practicing teachers when the two groups were examined separately."
+  }
+ ],
+ "fulltext_chars": 62526,
+ "fulltext_url": "",
+ "game_category": "tabletop-or-roleplay",
+ "key_finding": "A board-game training program shifted attitudes toward parental involvement positively, but only among practising teachers.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 21,
+ "quotes_verified": "1/1",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "n = 31 teachers and trainees",
+ "subject_domain": "teacher competencies for parental involvement",
+ "theme": "teachers-classroom",
+ "title": "Bridging the Parent Gap: Promoting Teachers’ Partnership Attitudes Through a Board Game",
+ "uid": "openalex:W7241998997",
+ "url": "https://doi.org/10.17083/w2g7zx98",
+ "venue": "International Journal of Serious Games",
+ "year": 2026
+}

@@ -83,7 +83,8 @@ class ReadResult:
 
 
 def _squash(text: str) -> str:
-    text = unicodedata.normalize("NFKC", text or "").lower()
+    text = unicodedata.normalize("NFKD", text or "")          # also splits ligatures and accents
+    text = "".join(c for c in text if not unicodedata.combining(c)).lower()
     return re.sub(r"[^a-z0-9]", "", text)
 
 

@@ -1,0 +1,41 @@
+{
+ "authors": [
+  "Ramón Cózar Gutiérrez",
+  "José Manuel Sáez López"
+ ],
+ "bibkey": "gutierrez2016gamebased",
+ "cited_by": 347,
+ "country_context": "not reported",
+ "design": "quasi-experimental",
+ "doi": "10.1186/s41239-016-0003-4",
+ "education_level": "higher-education",
+ "findings": [
+  {
+   "claim": "The training significantly favoured knowledge of, attitudes on and application of game-based learning and gamification.",
+   "page": 8,
+   "quote": "The training has significantly favoured knowledge of, attitudes on and the application of game-based learning and gamification (Wilcoxon test, sign test)."
+  },
+  {
+   "claim": "Participants valued that immersive game-based learning involves a higher level of student activity and engagement.",
+   "page": 1,
+   "quote": "they value the fact that game-based learning through immersive environments allows for learning that involves a higher level of activity and engagement of the students"
+  }
+ ],
+ "fulltext_chars": 30162,
+ "fulltext_url": "",
+ "game_category": "commercial-game-repurposed",
+ "key_finding": "MinecraftEdu training significantly improved pre-service teachers' knowledge of, attitudes toward and application of game-based learning.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 11,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "not reported",
+ "subject_domain": "teaching history and social sciences (pre-service teachers)",
+ "theme": "teachers-classroom",
+ "title": "Game-based learning and gamification in initial teacher training in the social sciences: an experiment with MinecraftEdu",
+ "uid": "openalex:W2273694327",
+ "url": "https://doi.org/10.1186/s41239-016-0003-4",
+ "venue": "International Journal of Educational Technology in Higher Education",
+ "year": 2016
+}

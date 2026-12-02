@@ -14,7 +14,7 @@ from collections import Counter, defaultdict
 from typing import List
 
 import config
-from latex_utils import escape_latex
+from latex_utils import escape_latex, latex_safe
 from storage import Store
 
 
@@ -59,7 +59,7 @@ def _short_authors(authors: List[str]) -> str:
 def _apa_authors(authors: List[str]) -> str:
     def fmt(a):
         ini = _initials(a)
-        return f"{_surname(a)}, {ini}" if ini else _surname(a)
+        return escape_latex(f"{_surname(a)}, {ini}" if ini else _surname(a))
     if not authors:
         return "Anonymous"
     shown = [fmt(a) for a in authors[:20]]
@@ -84,7 +84,7 @@ def _bib_labels(notes: List[dict]) -> dict:
         items.sort(key=lambda n: _ascii_sort_key(n["title"]))
         for i, n in enumerate(items):
             suffix = chr(ord("a") + i) if len(items) > 1 and i < 26 else ""
-            labels[n["bibkey"]] = f"{who}({year}{suffix})"
+            labels[n["bibkey"]] = latex_safe(f"{who}({year}{suffix})")
     return labels
 
 

@@ -1,0 +1,41 @@
+{
+ "authors": [
+  "Fernando Luís Almeida",
+  "Jorge Manuel de Azevedo Pereira Simões"
+ ],
+ "bibkey": "almeida2019role",
+ "cited_by": 477,
+ "country_context": "Portugal",
+ "design": "qualitative",
+ "doi": "10.30935/cet.554469",
+ "education_level": "higher-education",
+ "findings": [
+  {
+   "claim": "Serious games and gamification appeared in fewer than 20% of the 25 projects, indicating residual adoption.",
+   "page": 1,
+   "quote": "The results indicate a residual adoption of serious games and gamification approaches only appear in less than 20% of the projects."
+  },
+  {
+   "claim": "Main benefits were greater student involvement, skills development and application in a real context.",
+   "page": 1,
+   "quote": "The main benefits brought to the education context include greater involvement of students in projects, development of their skills and its application in a real context."
+  }
+ ],
+ "fulltext_chars": 39990,
+ "fulltext_url": "",
+ "game_category": "serious-game-or-simulation",
+ "key_finding": "In 25 Portuguese higher-education projects, serious games and gamification appeared in under 20% of cases.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 17,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "25 case studies",
+ "subject_domain": "Education 4.0 projects",
+ "theme": "serious-games-simulations",
+ "title": "The Role of Serious Games, Gamification and Industry 4.0 Tools in the Education 4.0 Paradigm",
+ "uid": "openalex:W2940253344",
+ "url": "https://doi.org/10.30935/cet.554469",
+ "venue": "Contemporary Educational Technology",
+ "year": 2019
+}

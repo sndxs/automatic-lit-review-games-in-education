@@ -1,0 +1,41 @@
+{
+ "authors": [
+  "Johannes Breuer",
+  "Gary Bente"
+ ],
+ "bibkey": "breuer2010why",
+ "cited_by": 705,
+ "country_context": "not reported",
+ "design": "conceptual-or-theoretical",
+ "doi": "10.7557/23.6111",
+ "education_level": "not-specified",
+ "findings": [
+  {
+   "claim": "Most games labelled serious are used in educational settings.",
+   "page": 15,
+   "quote": "the majority of the games labelled serious are used in educational settings of various kinds"
+  },
+  {
+   "claim": "The authors argue for a blended experience that integrates enjoyment and learning.",
+   "page": 15,
+   "quote": "special emphasis needs to be placed on the necessity for a blended learning experience which seamlessly integrates enjoyment and learning"
+  }
+ ],
+ "fulltext_chars": 43032,
+ "fulltext_url": "",
+ "game_category": "serious-game-or-simulation",
+ "key_finding": "Serious games mostly serve education and need a blended experience that integrates enjoyment and learning.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 19,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "not applicable (conceptual)",
+ "subject_domain": "relation of serious games and learning",
+ "theme": "serious-games-simulations",
+ "title": "Why so serious? On the relation of serious games and learning",
+ "uid": "openalex:W2111927271",
+ "url": "https://doi.org/10.7557/23.6111",
+ "venue": "Eludamos Journal for Computer Game Culture",
+ "year": 2010
+}

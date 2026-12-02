@@ -17,11 +17,26 @@ _LATEX_ESCAPES = {
 }
 
 
+def latex_safe(text: str) -> str:
+    """Make text compilable with pdflatex + inputenc(utf8) + T1: keep Latin-1 / Latin Extended-A and
+    common punctuation, fold everything else (Greek, Cyrillic, CJK, rare symbols) to ASCII or drop it.
+    Source metadata (author names, titles) can contain any script."""
+    import unicodedata
+    out = []
+    for ch in text or "":
+        o = ord(ch)
+        if o < 0x180 or 0x2010 <= o <= 0x2027 or 0x2030 <= o <= 0x203A or ch == "€":
+            out.append(ch)
+        else:
+            out.append(unicodedata.normalize("NFKD", ch).encode("ascii", "ignore").decode())
+    return "".join(out)
+
+
 def escape_latex(text: str) -> str:
     """Escape LaTeX special characters in text that didn't come from an LLM
     already asked to produce LaTeX (e.g. a raw record title inserted
     directly by Python)."""
-    return "".join(_LATEX_ESCAPES.get(ch, ch) for ch in text or "")
+    return "".join(_LATEX_ESCAPES.get(ch, ch) for ch in latex_safe(text))
 
 
 def markdown_to_latex_italics(text: str) -> str:

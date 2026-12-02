@@ -1,0 +1,42 @@
+{
+ "authors": [
+  "Damien Djaouti",
+  "Julián Álvarez",
+  "Jean‐Pierre Jessel"
+ ],
+ "bibkey": "djaouti2011classifying",
+ "cited_by": 588,
+ "country_context": "not reported",
+ "design": "conceptual-or-theoretical",
+ "doi": "10.4018/978-1-60960-495-0.ch006",
+ "education_level": "not-specified",
+ "findings": [
+  {
+   "claim": "The chapter introduces the G/P/S model to address limitations of earlier classification systems.",
+   "page": 2,
+   "quote": "We will then introduce a new classification that addresses a number of these limitations: the G/P/S model."
+  },
+  {
+   "claim": "The model classifies games by both serious-related and game-related characteristics.",
+   "page": 2,
+   "quote": "classifies games according to both their serious-related and game-related characteristics"
+  }
+ ],
+ "fulltext_chars": 48899,
+ "fulltext_url": "",
+ "game_category": "serious-game-or-simulation",
+ "key_finding": "The G/P/S model classifies serious games by their serious-related and game-related characteristics.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 21,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "not applicable (classification chapter)",
+ "subject_domain": "classification of serious games",
+ "theme": "serious-games-simulations",
+ "title": "Classifying Serious Games: The G/P/S Model",
+ "uid": "openalex:W2502626378",
+ "url": "https://doi.org/10.4018/978-1-60960-495-0.ch006",
+ "venue": "Advances in game-based learning book series",
+ "year": 2011
+}

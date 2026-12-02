@@ -1,0 +1,46 @@
+{
+ "authors": [
+  "Wilk Oliveira",
+  "Juho Hamari",
+  "Lei Shi",
+  "Armando M. Toda",
+  "Luiz Rodrigues",
+  "Paula T. Palomino",
+  "Seiji Isotani"
+ ],
+ "bibkey": "oliveira2022tailored",
+ "cited_by": 605,
+ "country_context": "not reported",
+ "design": "systematic-review-or-meta-analysis",
+ "doi": "10.1007/s10639-022-11122-4",
+ "education_level": "not-specified",
+ "findings": [
+  {
+   "claim": "The review screened 2,108 studies and analysed 19 on tailored gamified education.",
+   "page": 1,
+   "quote": "we analysed 2108 studies and identified 19 studies to answer our research questions"
+  },
+  {
+   "claim": "Most studies tailor only to students' gamer types, and most experiments give insufficient statistical evidence, especially on learning performance.",
+   "page": 1,
+   "quote": "The results indicate that most of the studies only consider students' gamer types to tailor the systems, and most of the experiments do not provide sufficient statistical evidence, especially regarding learning performance using tailored gamified systems."
+  }
+ ],
+ "fulltext_chars": 70967,
+ "fulltext_url": "",
+ "game_category": "gamification",
+ "key_finding": "A systematic review of 19 tailored-gamification studies found most tailor only to gamer type and lack sufficient statistical evidence on learning performance.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 34,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "k = 19 studies (2,108 screened)",
+ "subject_domain": "tailored (personalised) gamification",
+ "theme": "gamification",
+ "title": "Tailored gamification in education: A literature review and future agenda",
+ "uid": "openalex:W4293060971",
+ "url": "https://doi.org/10.1007/s10639-022-11122-4",
+ "venue": "Education and Information Technologies",
+ "year": 2022
+}

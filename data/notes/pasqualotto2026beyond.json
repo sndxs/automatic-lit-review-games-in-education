@@ -1,0 +1,49 @@
+{
+ "authors": [
+  "Angela Pasqualotto",
+  "Manon Bochud",
+  "Jessy Damas",
+  "Zeno Menestrina",
+  "Irène Altarelli",
+  "Martina Röthlisberger",
+  "Johannes Christoph Ziegler",
+  "Pascal Zesiger",
+  "Silvia Brem",
+  "Daphné Bavelier"
+ ],
+ "bibkey": "pasqualotto2026beyond",
+ "cited_by": 1,
+ "country_context": "not reported (French and Italian versions)",
+ "design": "design-and-development",
+ "doi": "10.17083/sa26bd49",
+ "education_level": "primary",
+ "findings": [
+  {
+   "claim": "Task completion was high (93-99.7%) and task durations were developmentally appropriate.",
+   "page": 1,
+   "quote": "completion was high across tasks (93- 99.7%), and task durations were developmentally appropriate (median 2.6-7.5 min)"
+  },
+  {
+   "claim": "Children rated the battery as enjoyable and easy to use.",
+   "page": 1,
+   "quote": "children rated the battery as enjoyable and easy to use"
+  }
+ ],
+ "fulltext_chars": 59575,
+ "fulltext_url": "",
+ "game_category": "game-based-assessment",
+ "key_finding": "A tablet-based gamified reading battery was feasible and rated enjoyable by 310 second-graders.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 23,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "N = 310 second-graders",
+ "subject_domain": "reading-related skills",
+ "theme": "game-based-assessment",
+ "title": "Beyond Fun: Gamified Multidomain Reading Assessment for Children",
+ "uid": "openalex:W7222839861",
+ "url": "https://doi.org/10.17083/sa26bd49",
+ "venue": "International Journal of Serious Games",
+ "year": 2026
+}

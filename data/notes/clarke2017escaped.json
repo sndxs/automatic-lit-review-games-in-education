@@ -1,0 +1,45 @@
+{
+ "authors": [
+  "Samantha Clarke",
+  "Daryl J. Peel",
+  "Sylvester Arnab",
+  "Luca Morini",
+  "Helen Keegan",
+  "Oliver Wood"
+ ],
+ "bibkey": "clarke2017escaped",
+ "cited_by": 406,
+ "country_context": "not reported",
+ "design": "design-and-development",
+ "doi": "10.17083/ijsg.v4i3.180",
+ "education_level": "higher-education",
+ "findings": [
+  {
+   "claim": "The paper offers an initial look at the feasibility and acceptance of educational escape rooms in higher education.",
+   "page": 12,
+   "quote": "Presented in this paper has been an initial look at the feasibility and acceptance of embedding interactive GBL, particular to the case of educational escape rooms into higher education settings."
+  },
+  {
+   "claim": "It also reports a developer's use of the escapED framework to build a research-methods prototype game.",
+   "page": 1,
+   "quote": "The paper also presents an external developer report of using the escapED framework to develop a prototype game for teaching research methods to Southampton University students."
+  }
+ ],
+ "fulltext_chars": 41982,
+ "fulltext_url": "",
+ "game_category": "escape-room",
+ "key_finding": "The escapED framework supports non-digital educational escape rooms; the paper offers only an initial look at feasibility and acceptance.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 14,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "not reported (pilot with university teaching staff)",
+ "subject_domain": "escape-room design framework for teaching staff and students",
+ "theme": "tabletop-roleplay-escape",
+ "title": "EscapED: A Framework for Creating Educational Escape Rooms and Interactive Games to For Higher/Further Education.",
+ "uid": "openalex:W2757288854",
+ "url": "https://doi.org/10.17083/ijsg.v4i3.180",
+ "venue": "International Journal of Serious Games",
+ "year": 2017
+}

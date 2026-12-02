@@ -1,0 +1,41 @@
+{
+ "authors": [
+  "Peppler, Kylie A.",
+  "Kafai, Yasmin B."
+ ],
+ "bibkey": "peppler2007what",
+ "cited_by": 0,
+ "country_context": "not reported",
+ "design": "qualitative",
+ "doi": "",
+ "education_level": "not-specified",
+ "findings": [
+  {
+   "claim": "The authors illustrate how video game making can provide a context for addressing participation, transparency and ethics.",
+   "page": 1,
+   "quote": "We illustrate how video game making can provide a context for addressing issues of participation, transparency and ethics."
+  },
+  {
+   "claim": "They discuss game-making benefits for illuminating game preferences and for learning software design and other academic content.",
+   "page": 1,
+   "quote": "game making approaches and their benefits for illuminating game preferences and learning both software design and other academic content"
+  }
+ ],
+ "fulltext_chars": 30731,
+ "fulltext_url": "",
+ "game_category": "game-design-activity",
+ "key_finding": "Youth game making is argued to support participation, transparency and ethics and learning of software design and academic content.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 8,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "not reported (ethnographic study of youth)",
+ "subject_domain": "game making and literacy practices",
+ "theme": "equity-design",
+ "title": "What Videogame Making Can Teach Us about Literacy and Learning: Alternative Pathways into Participatory Culture",
+ "uid": "eric:ED521155",
+ "url": "https://eric.ed.gov/?id=ED521155",
+ "venue": "Online Submission",
+ "year": 2007
+}

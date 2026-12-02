@@ -1,0 +1,41 @@
+{
+ "authors": [
+  "Karsenti, Thierry",
+  "Bugmann, Julien"
+ ],
+ "bibkey": "karsenti2017exploring",
+ "cited_by": 0,
+ "country_context": "Canada",
+ "design": "mixed-methods",
+ "doi": "",
+ "education_level": "primary",
+ "findings": [
+  {
+   "claim": "The authors conclude from their exploratory study that Minecraft has real educational value.",
+   "page": 4,
+   "quote": "The results of this exploratory study of 118 students in two Québec elementary schools confirm that Minecraft has real educational value."
+  },
+  {
+   "claim": "Advanced Minecraft levels elicited basic programming skills.",
+   "page": 4,
+   "quote": "Minecraft's advanced levels elicited basic programming skills"
+  }
+ ],
+ "fulltext_chars": 12548,
+ "fulltext_url": "",
+ "game_category": "commercial-game-repurposed",
+ "key_finding": "An exploratory Minecraft challenge with 118 elementary pupils led the authors to conclude Minecraft has real educational value.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 5,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "N = 118 elementary students",
+ "subject_domain": "general educational potential of Minecraft",
+ "theme": "commercial-games",
+ "title": "Exploring the Educational Potential of Minecraft: The Case of 118 Elementary-School Students",
+ "uid": "eric:ED579314",
+ "url": "https://eric.ed.gov/?id=ED579314",
+ "venue": "International Association for Development of the Information Society",
+ "year": 2017
+}

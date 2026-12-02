@@ -1,0 +1,42 @@
+{
+ "authors": [
+  "Manuel J. Gomez",
+  "José A. Ruipérez-Valiente",
+  "Félix J. García Clemente"
+ ],
+ "bibkey": "gomez2022systematic",
+ "cited_by": 0,
+ "country_context": "not reported",
+ "design": "systematic-review-or-meta-analysis",
+ "doi": "10.48550/arxiv.2207.07369",
+ "education_level": "mixed",
+ "findings": [
+  {
+   "claim": "Games are mainly used in K-16 education for assessment and validation purposes.",
+   "page": 19,
+   "quote": "Based on a detailed systematic review of the 65 selected papers, we concluded that games are mainly used in K-16 education for assessment and validation purposes."
+  },
+  {
+   "claim": "Most studies used small data samples and simple techniques to process data and assess students.",
+   "page": 19,
+   "quote": "we found that most of the studies used small data samples and simple techniques to process these data and assess students."
+  }
+ ],
+ "fulltext_chars": 75248,
+ "fulltext_url": "",
+ "game_category": "game-based-assessment",
+ "key_finding": "Across 65 empirical studies, games for assessment are mainly used in K-16 education, usually with small samples and simple analysis methods.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 25,
+ "quotes_verified": "2/2",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "k = 65 empirical studies",
+ "subject_domain": "game-based assessment",
+ "theme": "game-based-assessment",
+ "title": "A Systematic Literature Review of Game-based Assessment Studies: Trends and Challenges",
+ "uid": "arxiv:2207.07369",
+ "url": "https://arxiv.org/abs/2207.07369",
+ "venue": "arXiv preprint",
+ "year": 2022
+}

@@ -1,0 +1,36 @@
+{
+ "authors": [
+  "Anne Johnson",
+  "Janice W. Kooken"
+ ],
+ "bibkey": "johnson2026rubricbased",
+ "cited_by": 1,
+ "country_context": "not reported",
+ "design": "other",
+ "doi": "10.17083/g4hehe08",
+ "education_level": "adult-or-professional",
+ "findings": [
+  {
+   "claim": "84-86% of participants showed change in at least one dimension, although agreement strength varied across dimensions.",
+   "page": 1,
+   "quote": "Results showed that 84-86% of participants demonstrated change in at least one dimension, and the proportion of dimensions that changed per participant was significantly different from zero across raters, although strength of agreement levels varied across dimensions."
+  }
+ ],
+ "fulltext_chars": 54068,
+ "fulltext_url": "",
+ "game_category": "serious-game-or-simulation",
+ "key_finding": "A rubric applied to open-ended responses detected change in systems thinking in 84-86% of serious-game participants.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 19,
+ "quotes_verified": "1/1",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "not reported",
+ "subject_domain": "systems thinking (national-security simulation)",
+ "theme": "game-based-assessment",
+ "title": "Rubric‑Based Assessment of Systems Thinking Change Using Serious Games",
+ "uid": "openalex:W7241650606",
+ "url": "https://doi.org/10.17083/g4hehe08",
+ "venue": "International Journal of Serious Games",
+ "year": 2026
+}

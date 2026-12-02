@@ -1,13 +1,28 @@
 {
+ "commercial-games": {
+  "n_papers": 2,
+  "text": "An exploratory Minecraft challenge with 118 elementary pupils led the authors to conclude that Minecraft has real educational value, with advanced levels eliciting basic programming skills \\citep{karsenti2017exploring}. A report on popular commercial games contends that some are popular partly because they effectively teach players how to play \\citep{wainess2011improving}.",
+  "updated": "2026-12-02T19:00:38+00:00"
+ },
+ "equity-design": {
+  "n_papers": 1,
+  "text": "Youth game making is argued to provide a context for addressing participation, transparency and ethics, and to support learning of software design and other academic content \\citep{peppler2007what}.",
+  "updated": "2026-12-02T19:00:38+00:00"
+ },
+ "game-based-assessment": {
+  "n_papers": 4,
+  "text": "A systematic review of 65 empirical studies found that games are mainly used for assessment and validation in K-16 education, usually with small samples and simple analysis techniques \\citep{gomez2022systematic}. Primary-school evidence is mixed: digital-game formative assessment produced no significant score difference from traditional assessment among 62 fifth-graders, although the researcher regards games as effective assessment tools because of their motivational impact \\citep{unay2026efficacy}, while a tablet-based gamified reading battery showed high task completion and was rated enjoyable by 310 second-graders \\citep{pasqualotto2026beyond}. In a serious-game setting, a rubric applied to open-ended responses detected change in systems thinking in 84--86\\% of participants, though agreement strength varied across dimensions \\citep{johnson2026rubricbased}.",
+  "updated": "2026-12-02T19:00:38+00:00"
+ },
  "gamification": {
-  "n_papers": 3,
-  "text": "In a university course, gamified students scored higher on practical assignments and overall but performed poorly on written assignments, and student reports suggested that inadequate testing of the system can sharply reduce its motivational effects \\citep{dominguezdiaz2013gamifying}. A four-month randomised experiment with 40 programming undergraduates found that gamification (ranking, points and badges) affected learners differently depending on their personality traits \\citep{smiderle2020impact}. By contrast, 60 final-year students rated a gamified, scenario-based negotiation module highly (means 4.22 to 4.84), although as a survey it reports perceptions rather than measured learning \\citep{hassan2026evaluating}.",
-  "updated": "2026-12-02T18:34:43+00:00"
+  "n_papers": 4,
+  "text": "A systematic review of 19 studies on tailored (personalised) gamification found that most tailor only to students' gamer types and that most experiments lack sufficient statistical evidence, especially on learning performance \\citep{oliveira2022tailored}. In a university course, gamified students scored higher on practical assignments and overall but performed poorly on written assignments, and student reports suggested that inadequate testing can sharply reduce a gamified system's motivational effects \\citep{dominguezdiaz2013gamifying}. A four-month randomised experiment with 40 programming undergraduates found that gamification affected learners differently depending on personality traits \\citep{smiderle2020impact}. By contrast, 60 final-year students rated a gamified, scenario-based negotiation module highly (means 4.22 to 4.84), although as a survey it reports perceptions rather than measured learning \\citep{hassan2026evaluating}.",
+  "updated": "2026-12-02T19:00:38+00:00"
  },
  "learning-outcomes": {
-  "n_papers": 3,
-  "text": "A board-game-assisted science lesson produced larger gains in science process skills than the control lesson among 52 fourth-graders \\citep{atmojo2027enhancing}, and a digital-game lesson model outperformed traditional instruction on mathematical literacy among 139 fourth-graders, with a moderate effect that held after controlling for prior achievement \\citep{bekbaeva2026effects}. Effects were less clear for aural skills in a music game-app, where the improvement was not statistically significant and the authors read the app as most effective for outcomes that structured practice and feedback can support \\citep{liu2026digital}. Both quasi-experiments used modest samples (52 and 139 pupils), so the evidence points to promise rather than robust effects \\citep{atmojo2027enhancing,bekbaeva2026effects}.",
-  "updated": "2026-12-02T18:34:43+00:00"
+  "n_papers": 4,
+  "text": "A meta-analysis of 86 studies found a medium to large advantage of digital game-based STEM learning over conventional STEM learning (g = 0.62), while added game-design elements gave only a small to medium enhancement over base game versions (g = 0.30), with elements added for content learning more effective than those added for gaming experience \\citep{gui2023effectiveness}. Primary-school studies point the same way but are small: a board-game-assisted science lesson produced larger gains in science process skills than the control lesson among 52 fourth-graders \\citep{atmojo2027enhancing}, and a digital-game lesson model outperformed traditional instruction on mathematical literacy among 139 fourth-graders, with a moderate effect that held after controlling for prior achievement \\citep{bekbaeva2026effects}. Effects were less clear for aural skills in a music game-app, where the improvement was not statistically significant \\citep{liu2026digital}.",
+  "updated": "2026-12-02T19:00:38+00:00"
  },
  "motivation-engagement": {
   "n_papers": 2,
@@ -20,19 +35,19 @@
   "updated": "2026-12-02T18:34:43+00:00"
  },
  "serious-games-simulations": {
-  "n_papers": 1,
-  "text": "One conceptual contribution proposes the LM-GM model, which maps pedagogical elements onto game mechanics to support the analysis and design of serious games, and reports that serious-game design has been linked with entertainment game design, particularly in the mechanics adopted \\citep{arnab2014mapping}.",
-  "updated": "2026-12-02T18:34:43+00:00"
+  "n_papers": 6,
+  "text": "Serious games are mostly used in educational settings, and a blended experience that integrates enjoyment and learning is argued to be needed \\citep{breuer2010why}. The LM-GM model maps pedagogical elements onto game mechanics to support analysis and design \\citep{arnab2014mapping}, and the G/P/S model classifies games by their serious-related and game-related characteristics \\citep{djaouti2011classifying}. A review of 135 immersive-VR serious games finds publications rising since 2015 and evaluation of learning still a critical weakness \\citep{checa2019review}. A study of 25 Portuguese higher-education projects found serious games and gamification in under 20\\% of cases, with benefits reported as greater student involvement and skills development \\citep{almeida2019role}. An overview states that serious games offer motivating, engaging, interactive and collaborative learning experiences \\citep{anastasiadis2018digital}.",
+  "updated": "2026-12-02T19:00:38+00:00"
  },
  "tabletop-roleplay-escape": {
-  "n_papers": 1,
-  "text": "A pilot of Dungeons and Dragons as a medium for teaching philosophy to undergraduates drew overall positive initial responses, but the authors caution that its exploratory nature limits conclusions and note that the game lacked embedded feedback to correct students' misunderstandings of the philosophers' positions \\citep{fordham2026use}.",
-  "updated": "2026-12-02T18:34:43+00:00"
+  "n_papers": 2,
+  "text": "A pilot of Dungeons and Dragons as a medium for teaching philosophy to undergraduates drew overall positive initial responses, but the authors caution that its exploratory nature limits conclusions and note that the game lacked embedded feedback to correct students' misunderstandings \\citep{fordham2026use}. The escapED framework supports the design of non-digital educational escape rooms for higher education, though the paper offers only an initial look at feasibility and acceptance \\citep{clarke2017escaped}.",
+  "updated": "2026-12-02T19:00:38+00:00"
  },
  "teachers-classroom": {
-  "n_papers": 1,
-  "text": "A four-dimensional framework has been proposed to help tutors judge whether a game or simulation suits their learning context; it was applied to two practice examples to test its usefulness \\citep{freitas2005how}.",
-  "updated": "2026-12-02T18:34:43+00:00"
+  "n_papers": 3,
+  "text": "A four-dimensional framework has been proposed to help tutors judge whether a game or simulation suits their learning context \\citep{freitas2005how}. Two training studies report attitude change: MinecraftEdu training significantly improved pre-service teachers' knowledge of, attitudes toward and application of game-based learning \\citep{gutierrez2016gamebased}, and a board-game training program shifted attitudes toward parental involvement positively, but only among practising teachers \\citep{kocsis2026bridging}.",
+  "updated": "2026-12-02T19:00:38+00:00"
  },
  "video-game-effects": {
   "n_papers": 1,

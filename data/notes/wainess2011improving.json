@@ -1,0 +1,37 @@
+{
+ "authors": [
+  "Wainess, Richard",
+  "Kerr, Deirdre",
+  "Koenig, Alan"
+ ],
+ "bibkey": "wainess2011improving",
+ "cited_by": 0,
+ "country_context": "not reported",
+ "design": "other",
+ "doi": "",
+ "education_level": "not-specified",
+ "findings": [
+  {
+   "claim": "The authors contend that certain commercial video games are popular partly because they effectively teach players how to play them.",
+   "page": 35,
+   "quote": "we contend that one of the reasons certain commercial video games are popular is they effectively teach players how to play the game"
+  }
+ ],
+ "fulltext_chars": 49635,
+ "fulltext_url": "",
+ "game_category": "commercial-game-repurposed",
+ "key_finding": "The authors contend popular commercial games succeed partly because they effectively teach players how to play.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 42,
+ "quotes_verified": "1/1",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "not reported",
+ "subject_domain": "how popular commercial video games teach players",
+ "theme": "commercial-games",
+ "title": "Improving the Way We Design Games for Learning by Examining How Popular Video Games Teach. CRESST Report 798",
+ "uid": "eric:ED522827",
+ "url": "https://eric.ed.gov/?id=ED522827",
+ "venue": "National Center for Research on Evaluation, Standards, and Student Testing (CRESST)",
+ "year": 2011
+}

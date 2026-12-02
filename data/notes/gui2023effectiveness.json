@@ -1,0 +1,50 @@
+{
+ "authors": [
+  "Yang Gui",
+  "Zhihui Cai",
+  "Yajiao Yang",
+  "Lingyuan Kong",
+  "Xitao Fan",
+  "Robert H. Tai"
+ ],
+ "bibkey": "gui2023effectiveness",
+ "cited_by": 307,
+ "country_context": "not reported",
+ "design": "systematic-review-or-meta-analysis",
+ "doi": "10.1186/s40594-023-00424-9",
+ "education_level": "mixed",
+ "findings": [
+  {
+   "claim": "Digital game-based STEM learning showed a medium to large general effect over conventional STEM learning (g = 0.624).",
+   "page": 1,
+   "quote": "the first meta-analysis revealed a medium to large general effect of digital game-based STEM learning over conventional STEM learning (g = 0.624, 95% CI [0.457, 0.790])"
+  },
+  {
+   "claim": "Added game-design elements gave only a small to medium enhancement over base game versions (g = 0.301).",
+   "page": 1,
+   "quote": "The results revealed a small to medium enhancement effect of added game-design elements over base game versions (g = 0.301, 95% CI [0.163, 0.438])."
+  },
+  {
+   "claim": "Game-design elements added for content learning were more effective than those added for gaming experience.",
+   "page": 1,
+   "quote": "our results indicated that the game-design elements added for content learning were more effective than those added for gaming experience"
+  }
+ ],
+ "fulltext_chars": 87030,
+ "fulltext_url": "",
+ "game_category": "digital-educational-game",
+ "key_finding": "A meta-analysis of 86 studies found a medium-to-large advantage of digital game-based STEM learning (g = 0.62) over conventional teaching.",
+ "limitations": [],
+ "model": "claude-sonnet-5-5 (read interactively in a Claude Code session, not by the daily pipeline)",
+ "pages": 25,
+ "quotes_verified": "3/3",
+ "read_at": "2026-12-02T18:59:43+00:00",
+ "sample": "k = 86 studies (136 effect sizes)",
+ "subject_domain": "STEM",
+ "theme": "learning-outcomes",
+ "title": "Effectiveness of digital educational game and game design in STEM learning: a meta-analytic review",
+ "uid": "openalex:W4377139150",
+ "url": "https://doi.org/10.1186/s40594-023-00424-9",
+ "venue": "International Journal of STEM Education",
+ "year": 2023
+}
