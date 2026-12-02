@@ -15,7 +15,7 @@ Start-Transcript -Path (Join-Path $Root ("logs\local_task_{0}.log" -f (Get-Date 
 # The D: drive does not record file ownership, so git needs an exception (process-local, no global config change).
 $env:GIT_CONFIG_COUNT = "1"
 $env:GIT_CONFIG_KEY_0 = "safe.directory"
-$env:GIT_CONFIG_VALUE_0 = ($Root -replace '\', '/')
+$env:GIT_CONFIG_VALUE_0 = $Root.Replace('\', '/')
 $env:GITHUB_REPOSITORY = "sndxs/automatic-lit-review-games-in-education"   # lets the email include repo/PDF links
 $env:PYTHONIOENCODING = "utf-8"
 $Bash = "C:\Program Files\Git\bin\bash.exe"
